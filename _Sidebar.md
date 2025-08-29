@@ -3,5 +3,5 @@
 ### reference commands
 * [[#ref (reference)]]
 * [[#global]]
-* [[#file]
+* [[#file]]
 * [[#folder]]
