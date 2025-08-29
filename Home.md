@@ -47,6 +47,7 @@ var struct = file_read_struct(<filepath>);
 ```
 
 ### How will the result struct (file) look like?
+```js
 { // file root struct
 	"data": { // this struct has the same reference id as the "reference_of_data" struct
 		"member1": "member1",
@@ -59,5 +60,7 @@ var struct = file_read_struct(<filepath>);
 		"member3": "member3"
 	}
 }
+```
+
 And of course you do not have to name your member "reference_of_data" in order to use the command `#ref`.
 Member names are only relevant for path declerations.
