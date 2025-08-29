@@ -1,6 +1,6 @@
 # Welcome!
 
-`RichJson` is a powerful extension to the JSON format, \
+`RichJson` is a powerful extension of the JSON format, \
 designed to make your game data highly modular and modifiable on the fly.
 
 > [!NOTE]
@@ -8,9 +8,9 @@ designed to make your game data highly modular and modifiable on the fly.
 > A `raptor Pro` License is required.
 
 ## Key Features
-* RichJson is not violating any JSON format konventions which means it can be reed by an other JSON parser.
-* What makes RichJson special against normal JSON files is its modularity which can be achievt by using the following features:
-  * referencing of JSON objects/files/folders and GameMaker assets and globals
+* RichJson is not violating any JSON format konventions which means it can be read by an other JSON parser.
+* What makes RichJson special against normal JSON files is its modularity which can be achieved by using the following features:
+  * referencing of JSON objects/files/folders and GameMaker assets/globals
   * inheritance of JSON objects/files/folders
   * calling of GameMaker constructor functions 
   * implementing of raptor interfaces
@@ -37,7 +37,7 @@ designed to make your game data highly modular and modifiable on the fly.
 		"member3": "member3"
 	},
 	"reference_of_data": "#ref:data" // this is were the magic happens #ref is a RichJson command,
-                                         // which will resolve the path starting at the file root
+                                      // which will resolve the path starting at the file root
 }
 ```
 
