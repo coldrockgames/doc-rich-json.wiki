@@ -24,7 +24,40 @@ designed to make your game data highly modular and modifiable on the fly.
 
 > [!NOTE]
 > Please note: I often used the term JSON object.\
-> A JSON object is equal to a struct in GameMaker.
+> A JSON object is equal to a struct in GameMaker.\
 > For now on I will use the term struct since its shorter.
 
 ## How does it look like?
+### 1. Just create a JSON file
+```js
+{ // file root struct
+	"data": {
+		"member1": "member1",
+		"member2": "member2",
+		"member3": "member3"
+	},
+	"reference_of_data": "#ref:data" // this is were the magic happens #ref is a RichJson command,
+                                         // which will resolve the path starting at the file root
+}
+```
+
+### 2. Read the file with the raptor function `file_read_struct` or `file_read_struct_async`
+```js
+var struct = file_read_struct(<filepath>);
+```
+
+### How will the result struct (file) look like?
+{ // file root struct
+	"data": { // this struct has the same reference id as the "reference_of_data" struct
+		"member1": "member1",
+		"member2": "member2",
+		"member3": "member3"
+	},
+	"reference_of_data": { // this struct has the same reference id as the "data" struct
+		"member1": "member1",
+		"member2": "member2",
+		"member3": "member3"
+	}
+}
+And of course you do not have to name your member "reference_of_data" in order to use the command `#ref`.
+Member names are only relevant for path declerations.
