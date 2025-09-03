@@ -41,7 +41,7 @@ designed to make your game data highly modular and modifiable on the fly.
 		"member3": "member3"
 	},
 	"reference_of_data": "#ref:data" // this is were the magic happens #ref is a RichJson command,
-                                      // which will resolve the path starting at the file root
+                                     // which will resolve the path starting at the file root
 }
 ```
 
