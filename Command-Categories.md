@@ -1,11 +1,11 @@
 ### String Commands
-As the name suggest these type of commands can be only used in strings. \
+As the name suggest these type of commands can be used in strings. \
 **Syntax:** \
 `"key": "#<command_name>:param(s)"` \
 The result of the command is going to be replaced with the string.
 
 ### Key Commands
-As the name suggest these type of commands can be only used in keys. \
+As the name suggest these type of commands can be used in keys. \
 Keys are basicly strings that are used for naming members in JSON. \
 **Syntax:** \
 `"#<command_name>:key": { ...params... }`
