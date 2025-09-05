@@ -1,5 +1,6 @@
 ## Getting started
 * [[Home]]
+* [[Command Categories]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
