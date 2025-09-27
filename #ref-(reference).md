@@ -12,10 +12,13 @@ The reference command is one of the core commands which is the reason why RichJs
 ```JS
 { // <-- root
     "some_struct": {
-        "some_array": [ 0, 1, 2, 3 ]
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
     },
     // in the above line the `#ref` command is going reference the member `some_array` of the struct 'some_struct'
-    "ref_array": "#ref:some_struct/some_array"
+    "ref_array": "#ref:some_struct/some_array",
+    "ref_string": "#ref:some_struct/some_string",
+    "ref_struct": "#ref:some_struct"
 }
 ```
 ### Resolved
@@ -25,8 +28,14 @@ The reference command is one of the core commands which is the reason why RichJs
 ```JS
 {
     "some_struct": {
-        "some_array": [ 0, 1, 2, 3 ]
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
     },
-    "ref_array": [ 0, 1, 2, 3 ]
+    "ref_array": [ 0, 1, 2, 3 ],                 // "#ref:some_struct/some_array"
+    "ref_string": "hi I am a string:)",          // "#ref:some_struct/some_string"
+    "ref_struct": {                              // "#ref:some_struct"
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
+    }
 }
 ```
