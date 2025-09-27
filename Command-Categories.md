@@ -6,7 +6,7 @@ The result of the command is going to be replaced with the string.
 
 ### Key Commands
 As the name suggest these type of commands can be used in keys. \
-Keys are basicly strings that are used for naming members in JSON. \
+The word 'key' again comes from the JSON format, the equivalent in GameMaker would be member. \
 **Syntax:** \
 `"#<command_name>:key": { ...params... }`
 > [!IMPORTANT]
@@ -21,7 +21,7 @@ Key Commands: `"#first#second#third:key": { ... }` \
 These commands will be executed in order using the result of the previous command if available. \
 Find a usecase here.
 
-### And Member Commands can be piped!
+### And Member Commands can be piped too!
 It is possible to pipe commands when needed like this: \
 `"key": "#first:param(s)|#second:param(s)|#third:param(s)"` \
 These commands will be executed in order useing the result of the previous command if available. \
