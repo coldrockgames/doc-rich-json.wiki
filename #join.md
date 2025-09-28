@@ -1,0 +1,64 @@
+## Description
+The `#join` command is a combination of the [[#ref|#ref (reference)]] command and the raptor function [struct_join](https://github.com/coldrockgames/gml-raptor/wiki/Little-Helpers). It is used for joining structs or arrays. \
+Notice that arrays are joined different in comparison to structs!
+
+## Syntax
+**mem:** `{ "key": "#join:<references>" }` \
+**key:** _no implementation_
+### Param(s)
+**references:** Define which structs or arrays are going to be joined like 'path/to/struct1, path/to/struct2, ... path/to/structx'.
+
+## Example
+### Before Applyment
+```JS
+{ // <-- root
+    "first_struct": {
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
+    },
+    "second_struct": {
+        "some_array": [ 4 ],
+        "some_string": "Hello World!",
+        "some_number": 404
+    },
+    // in the above line the `#join` command is going to join the members `first_struct` and 'second_struct'
+    "join_first_second": "#join:first_struct, second_struct",
+    "join_second_first": "#join:second_struct, first_struct",
+    "join_some_arrays1": "#join:first_struct/some_array, second_struct/some_array",
+    "join_some_arrays2": "#join:second_struct/some_array, first_struct/some_array"
+}
+```
+### After Applyment
+> [!NOTE]
+> Left struct loses against right struct. \
+> left < right \
+> `"#join:first_struct, second_struct"`
+
+```JS
+{
+    "first_struct": {
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
+    },
+    "second_struct": {
+        "some_array": [ 4 ],
+        "some_string": "Hello World!",
+        "some_number": 404
+    },
+
+    "join_first_second": {                       // "#join:first_struct, second_struct"
+        "some_array": [ 4 ],
+        "some_string": "Hello World!",
+        "some_number": 404
+    },
+    "join_second_first": {                       // "#join:second_struct, first_struct"
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
+        "some_number": 404
+    },
+
+    "join_some_arrays1": [ 0, 1, 2, 3, 4 ],       // "#join:first_struct/some_array, second_struct/some_array"
+    "join_some_arrays2": [ 4, 0, 1, 2, 3 ]        // "#join:second_struct/some_array, first_struct/some_array"
+}
+```
+# Auther Recomentation, check out: [[#global]]
