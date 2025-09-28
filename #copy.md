@@ -3,7 +3,7 @@ The `#copy` command is a combination of the [[#ref|#ref (reference)]] command an
 It is used to recursively clone structs or arrays.
 
 ## Syntax
-**mem:** `{ "key": "#copy:<path>" }` \
+**member:** `{ "key": "#copy:<path>" }` \
 **key:** _no implementation_
 ### Param(s)
 **path:** Define the path to a member like this 'my/path/to/member', this member is going to be cloned.
