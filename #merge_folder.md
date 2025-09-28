@@ -63,4 +63,4 @@ The `#merge_folder`command acts very similar to the [[#join]] command, despite t
     }
 }
 ```
-# Auther Recomentation, check out: [[#merge_folder]]
+# Auther Recomentation, check out: [[#func]]
