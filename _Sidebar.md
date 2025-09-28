@@ -8,6 +8,7 @@
 * [[#file]]
 * [[#folder]]
 * [[#join]]
+* [[#merge_folder]]
 ## Constructor Functions
 ## Inheritance and Interfaces
 ## String interpolations
