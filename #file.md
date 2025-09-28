@@ -24,7 +24,7 @@ Check out the raptor `file_read_struct` function [here](https://github.com/coldr
 ### After Applyment
 ```JS
 {
-    "ref_asset": _content of the JSON file_
+    "ref_file": _content of the JSON file_
 }
 ```
 > [!IMPORTANT]
