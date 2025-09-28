@@ -33,4 +33,4 @@ Since JSON structure also consits of arrays, you simply want to reference elemem
     "ref_array2": 2                                // "#ref:some_array[0]|some_array[1][0]",
 }
 ```
-# Auther Recomentation, check out: [[Command Batching]]
+# Auther Recomentation, check out: [[Late Apply]]
