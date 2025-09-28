@@ -5,8 +5,8 @@ The `#bgr` command simply resolves a bgr color at runtime.
 **member:** `{ "key": "#bgr:<b>, <g>, <r>" }` | `{ "key": "#bgr:<bb><gg><rr>" }` \
 **key:** _no implementation_
 ### Param(s)
-**(b)lue:** Blue proportion 0-255 | hex
-**(g)reen:** Green proportion 0-255 | hex
+**(b)lue:** Blue proportion 0-255 | hex \
+**(g)reen:** Green proportion 0-255 | hex \
 **(r)ed:** Red proportion 0-255 | hex
 
 ## Example
