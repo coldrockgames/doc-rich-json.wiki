@@ -43,4 +43,4 @@ When used right, this feature becomes very powerfull.
     "function_result": "Hello World!"                // "#ref:some_struct|#invoke:some_function"
 }
 ```
-# Auther Recomentation, check out: [[Command Piping]]
+# Auther Recomentation, check out: [[Array Access]]
