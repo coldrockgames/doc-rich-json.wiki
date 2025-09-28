@@ -6,15 +6,15 @@
 ## Technical Concepts
 * [[Command Categories]]
 * [[Command Batching]]
+* [[Command Pipeing]]
 * [[Array Access]]
 * [[Late Apply]]
-* Json Key
+* Json Key Only
   * [[Constructor]]
   * [[Inheritance]]
   * [[Interface]]
-* Json Member
+* Json Member Only
   * [[String Interpolations]]
-  * [[Command Pipeing]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
