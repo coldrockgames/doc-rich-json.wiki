@@ -7,6 +7,7 @@
 * [[#asset]]
 * [[#file]]
 * [[#folder]]
+* [[#join]]
 ## Constructor Functions
 ## Inheritance and Interfaces
 ## String interpolations
