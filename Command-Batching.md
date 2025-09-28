@@ -11,10 +11,11 @@ Not at least, cause there is the oppertunity for RichJson modules.
 
 ## Example
 ### Before Applyment
+```JS
 function do_something() {
     return "Hello World!";
 }
-```JS
+
 {
     "text": "#func#invoke:do_something"
 }
