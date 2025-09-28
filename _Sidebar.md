@@ -9,6 +9,8 @@
 * [[#folder]]
 * [[#join]]
 * [[#merge_folder]]
+* [[#func]]
+* [[#copy]]
 ## Constructor Functions
 ## Inheritance and Interfaces
 ## String interpolations
