@@ -35,7 +35,7 @@ The `#merge_folder`command acts very similar to the [[#join]] command, despite t
     }
 }
 
-// And than there is a master file that merges the 'normal_spider' folder
+// And that there is a master file that merges the 'normal_spider' folder:
 { // <-- root
     "normal_spider": "#merge_folder:monsters/normal_spider",
 }
@@ -50,7 +50,7 @@ The `#merge_folder`command acts very similar to the [[#join]] command, despite t
     "normal_spider": {                                  // "#merge_folder:monsters/normal_spider"
         "name": "=lg/path/to/name",
         "aggro_range": 50,
-        "sprite_index": _GameMaker sprite id_,
+        "sprite_index": _sprite id_,
         "image_xscale": 0.8,
         "image_yscale": 0.8,
         "base_stats": {
@@ -63,4 +63,4 @@ The `#merge_folder`command acts very similar to the [[#join]] command, despite t
     }
 }
 ```
-# Auther Recomentation, check out: [[#func]]
+# Auther Recomentation, check out next: [[#func]]
