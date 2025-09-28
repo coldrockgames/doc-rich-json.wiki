@@ -1,5 +1,5 @@
 ## Description
-The `#global` command acts very similar to the `#ref` command, despite the fact that it is used to reference global variables.
+The `#global` command acts very similar to the [[#ref|#ref (reference)]] command, despite the fact that it is used to reference global variables.
 
 ## Syntax
 **member:** `{ "key": "#global:<path>" }` \
