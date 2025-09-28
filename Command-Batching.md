@@ -26,4 +26,4 @@ function do_something() {
     "text": "Hello World!"
 }
 ```
-# Auther Recomentation, check out: [[Command Pipeing]]
+# Auther Recomentation, check out: [[Command Piping]]
