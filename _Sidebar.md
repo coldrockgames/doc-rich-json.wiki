@@ -1,6 +1,5 @@
 ## Getting started
 * [[Home]]
-* [[Command Categories]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
@@ -11,14 +10,20 @@
 * [[#merge_folder]]
 * [[#func]]
 * [[#copy]]
-## Color Commands
-* [[#color]]
-* [[#rgb]]
-* [[#bgr]]
-* [[#hsv]]
-* [[#scribble]]
-## Constructor Functions
-## Inheritance and Interfaces
-## String interpolations
+* Color Commands
+  * [[#color]]
+  * [[#rgb]]
+  * [[#bgr]]
+  * [[#hsv]]
+  * [[#scribble]]
+## Technical Concepts
+* [[Command Categories]]
+### Json Key
+* [[Constructor]]
+* [[Inheritance]]
+* [[Interface]]
+### Json Value
+* [[String Interpolations]]
+* [[Command Pipeing]]
 ## Late Apply Commands
 ## Built-in Modules
