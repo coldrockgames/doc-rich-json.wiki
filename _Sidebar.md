@@ -8,13 +8,12 @@
 * [[Command Batching]]
 * [[Command Piping]]
 * [[Array Access]]
+* [[String Interpolation]]
 * [[Late Apply]]
 * Json Key Only
   * [[Constructor]]
   * [[Inheritance]]
   * [[Interface]]
-* Json Member Only
-  * [[String Interpolation]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
@@ -36,6 +35,7 @@
 * [[#invoke]]
 * [[#choose]]
 ## Modules
+* [[Create a Module]]
 * raptor
   * [[#scribble]]
   * [[#script]]
