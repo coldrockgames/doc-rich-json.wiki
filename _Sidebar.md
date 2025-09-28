@@ -14,7 +14,7 @@
   * [[Inheritance]]
   * [[Interface]]
 * Json Member Only
-  * [[String Interpolations]]
+  * [[String Interpolation]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
