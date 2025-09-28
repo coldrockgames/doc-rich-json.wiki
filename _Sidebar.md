@@ -6,7 +6,7 @@
 ## Technical Concepts
 * [[Command Categories]]
 * [[Command Batching]]
-* [[Command Pipeing]]
+* [[Command Piping]]
 * [[Array Access]]
 * [[Late Apply]]
 * Json Key Only
