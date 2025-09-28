@@ -2,7 +2,7 @@
 The `#global` command acts very similar to the `#ref` command, despite the fact that it is used to reference global variables.
 
 ## Syntax
-**mem:** `{ "key": "#global:<path>" }` \
+**member:** `{ "key": "#global:<path>" }` \
 **key:** _no implementation_
 ### Param(s)
 **path:** Define the path to a global variable like 'name_of_global_var', its also possible to reference members in the global variable (struct) like 'my_global/some_member'.
@@ -40,3 +40,4 @@ global.some_global = {
     }
 }
 ```
+# Auther Recomentation, check out: [[#asset]]
