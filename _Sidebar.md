@@ -3,6 +3,18 @@
 * [[Configuration]]
 * [[Demo Video]]
 * [[Best Practises]]
+## Technical Concepts
+* [[Command Categories]]
+* [[Command Batching]]
+* [[Array Access]]
+* [[Late Apply]]
+* Json Key
+  * [[Constructor]]
+  * [[Inheritance]]
+  * [[Interface]]
+* Json Member
+  * [[String Interpolations]]
+  * [[Command Pipeing]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
@@ -18,18 +30,6 @@
   * [[#rgb]]
   * [[#bgr]]
   * [[#hsv]]
-## Technical Concepts
-* [[Command Categories]]
-* [[Command Batching]]
-* [[Array Access]]
-* [[Late Apply]]
-* Json Key
-  * [[Constructor]]
-  * [[Inheritance]]
-  * [[Interface]]
-* Json Member
-  * [[String Interpolations]]
-  * [[Command Pipeing]]
 ## Late Apply Commands
 * [[#self]]
 * [[#twin]]
