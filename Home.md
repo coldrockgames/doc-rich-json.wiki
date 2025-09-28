@@ -69,4 +69,4 @@ var struct = file_read_struct(<filepath>);
 And of course you do not have to name your member "reference_of_data" in order to use the command `#ref`.
 Member names are only relevant for path declarations.
 
-Start by understanding the reference command [[here|#ref (reference)]].
+Start by understanding [[Command Categories]].
