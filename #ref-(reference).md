@@ -8,7 +8,7 @@ The reference command is one of the core commands which is the reason why RichJs
 **path:** Define the path to a member like this 'my/path/to/member', the path needs to be absolut starting from current root.
 
 ## Example
-### Unresolved
+### Before Applyment
 ```JS
 { // <-- root
     "some_struct": {
@@ -21,10 +21,10 @@ The reference command is one of the core commands which is the reason why RichJs
     "ref_struct": "#ref:some_struct"
 }
 ```
-### Resolved
+### After Applyment
 > [!NOTE]
 > Please do not get confused of the term 'reference' here, \
-> it absolutly depends on the data type, if the given member is going to be realy referenced. (reference data types)
+> it absolutly depends on the data type, if the given member is going to be realy referenced.
 ```JS
 {
     "some_struct": {
