@@ -16,6 +16,7 @@
 * [[#rgb]]
 * [[#bgr]]
 * [[#hsv]]
+* [[#scribble]]
 ## Constructor Functions
 ## Inheritance and Interfaces
 ## String interpolations
