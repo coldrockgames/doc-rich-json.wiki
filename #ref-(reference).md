@@ -39,4 +39,4 @@ The reference command is one of the core commands which is the reason why RichJs
     }
 }
 ```
-# Auther Recomentation: [[#global]]
+# Auther Recomentation, check out: [[#global]]
