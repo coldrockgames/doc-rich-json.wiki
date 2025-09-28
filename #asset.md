@@ -18,7 +18,7 @@ The `#asset` command simply resolves a GameMaker asset at runtime. \
 
 ```JS
 { // <-- root
-    // in the above line the `#asset` command is going reference the sprite named `sprDefaultButton`
+    // in the above line the `#asset` command is going to reference the sprite named `sprDefaultButton`
     "ref_asset": "#asset:sprDefaultButton"
 }
 ```
