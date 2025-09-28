@@ -11,6 +11,11 @@
 * [[#merge_folder]]
 * [[#func]]
 * [[#copy]]
+## Color Commands
+* [[#color]]
+* [[#rgb]]
+* [[#bgr]]
+* [[#hsv]]
 ## Constructor Functions
 ## Inheritance and Interfaces
 ## String interpolations
