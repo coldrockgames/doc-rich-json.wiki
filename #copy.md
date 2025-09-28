@@ -34,4 +34,4 @@ It is used to recursively clone structs or arrays.
     },
 }
 ```
-# Auther Recomentation, check out: [[#merge_folder]]
+# Auther Recomentation, check out: [[Command Batching]]
