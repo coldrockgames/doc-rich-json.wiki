@@ -1,5 +1,8 @@
 ## Getting started
 * [[Home]]
+* [[Configuration]]
+* [[Demo Video]]
+* [[Best Practises]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
