@@ -27,7 +27,7 @@
   * [[Constructor]]
   * [[Inheritance]]
   * [[Interface]]
-* Json Value
+* Json Member
   * [[String Interpolations]]
   * [[Command Pipeing]]
 ## Late Apply Commands
