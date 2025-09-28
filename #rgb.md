@@ -5,8 +5,8 @@ The `#rgb` command simply resolves a rgb color at runtime.
 **member:** `{ "key": "#rgb:<r>, <g>, <b>" }` | `{ "key": "#rgb:<rr><gg><bb>" }`\
 **key:** _no implementation_
 ### Param(s)
-**(r)ed:** Red proportion 0-255 | hex
-**(g)reen:** Green proportion 0-255 | hex
+**(r)ed:** Red proportion 0-255 | hex \
+**(g)reen:** Green proportion 0-255 | hex \
 **(b)lue:** Blue proportion 0-255 | hex
 
 ## Example
