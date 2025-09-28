@@ -14,13 +14,6 @@ The word 'key' again comes from the JSON format, the equivalent in GameMaker wou
 > In fact: `"#some_command:some_name": { ... }` is going to be resolved as \
 > `"some_name": { ... }`
 
-### Commands can be batched!
-It is possible to batch commands when needed like this: \
-Member Commands: `"key": "#first#second#third:param(s)"` \
-Key Commands: `"#first#second#third:key": { ... }` \
-These commands will be executed in order using the result of the previous command if available. \
-Find a usecase here.
-
 ### And Member Commands can be piped too!
 It is possible to pipe commands when needed like this: \
 `"key": "#first:param(s)|#second:param(s)|#third:param(s)"` \
