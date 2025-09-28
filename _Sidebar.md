@@ -4,6 +4,7 @@
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
+* [[#asset]]
 * [[#file]]
 * [[#folder]]
 ## Constructor Functions
