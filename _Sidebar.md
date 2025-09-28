@@ -18,12 +18,12 @@
   * [[#scribble]]
 ## Technical Concepts
 * [[Command Categories]]
-### Json Key
-* [[Constructor]]
-* [[Inheritance]]
-* [[Interface]]
-### Json Value
-* [[String Interpolations]]
-* [[Command Pipeing]]
+* Json Key
+  * [[Constructor]]
+  * [[Inheritance]]
+  * [[Interface]]
+* Json Value
+  * [[String Interpolations]]
+  * [[Command Pipeing]]
 ## Late Apply Commands
 ## Built-in Modules
