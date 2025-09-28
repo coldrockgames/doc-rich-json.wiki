@@ -22,3 +22,4 @@ Use see pipeing work very similar to batching with the exception that every comm
 Find a usecase here.
 > [!NOTE]
 > It is not possible to pipe Key Commands.
+# Auther Recomentation, check out: [[#ref|#ref (reference)]]
