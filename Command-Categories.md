@@ -13,13 +13,4 @@ The word 'key' again comes from the JSON format, the equivalent in GameMaker wou
 > Its important to know that key commands are not a part of the resolved key.\
 > In fact: `"#some_command:some_name": { ... }` is going to be resolved as \
 > `"some_name": { ... }`
-
-### And Member Commands can be piped too!
-It is possible to pipe commands when needed like this: \
-`"key": "#first:param(s)|#second:param(s)|#third:param(s)"` \
-These commands will be executed in order useing the result of the previous command if available. \
-Use see pipeing work very similar to batching with the exception that every command can have its own param(s). \
-Find a usecase here.
-> [!NOTE]
-> It is not possible to pipe Key Commands.
 # Auther Recomentation, check out: [[#ref|#ref (reference)]]
