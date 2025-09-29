@@ -13,4 +13,5 @@ The word 'key' again comes from the JSON format, the equivalent in GameMaker wou
 > Its important to know that key commands are not a part of the resolved key.\
 > In fact: `"#some_command:some_name": { ... }` is going to be resolved as \
 > `"some_name": { ... }`
-# Auther Recomentation, check out: [[#ref|#ref (reference)]]
+
+### Recommendation: check out [[#ref|#ref (reference)]]
