@@ -1,5 +1,5 @@
 ## Description
-If [[String Interpolation]] was not a challenge for you, than this concept is for you. \
+If [[String Interpolation]] was not a big deal for you, than Late Applyment is for you. \
 Due to the varying timing of resolvement, this can become quite complex. What do we mean by that? \
 First we have to understand when RichJson is resolving expressions: \
 ### Normal Applyment
@@ -30,8 +30,10 @@ Moreover, features like [[Constructor]] and [[Interface]] have also late apply p
 **Okay, so what's the deal than?** _you may ask_ \
 We found that there can be many situations in development where this feature can be quite handy. \
 Let me demonstrate some usecases with the following examples...
+> [!IMPORTANT]
+> Again these examples are not intended to show you [[Best Practices]].
 
-## Example 1
+## Example 1 Random Monsters
 ### Before Applyment
 ```JS
 // Image you want some random looking monsters
@@ -63,12 +65,13 @@ var spider3 = instance_create(20, 60, Spider, init_data);
     "sprite_index": _sprite id_
 }
 ```
-## Example 2
+## Example 2 Preprocessing
 ### Before Applyment
 ```JS
 // Image you want to make some preprocessing
 // spider.json
 {
+    // the function 'calculate_health_points' is initialized in the create event of the spieder object
     "hp": "#self#invoke:calculate_health_points"
 }
 ```
@@ -90,6 +93,47 @@ var spider = instance_create(20, 20, Spider, init_data);
 
 {
     "hp": _calculated hp value_
+}
+```
+## Example 3 Modular Content Creation
+### Before Applyment
+```JS
+// Image you have a base file and a specific monster file
+// base.json
+{
+    "name": null,
+    "hp": "#self#invoke:calculate_health_points",
+    "stats_text": null
+}
+// spider.json
+{
+    "name": "Spider",
+    "stats_text": "Name: {#ref:name} \n HP: {#self:hp}"
+}
+```
+### After Normal Applyment
+```JS
+// somewhere in gml code:
+var init_data = struct_join(
+    file_read_struct("monsters/base.json"),
+    file_read_struct("monsters/spider.json")
+);
+
+{
+    "name": "Spider",
+    "hp": "#self#invoke:calculate_health_points",
+    "stats_text": "Name: Spider \n HP: {#self:hp}"
+}
+```
+### After Late Applyment
+```JS
+// somewhere in gml code:
+var spider = instance_create(20, 20, Spider, init_data);
+
+{
+    "name": "Spider",
+    "hp": 30,
+    "stats_text": "Name: Spider \n HP: 30"
 }
 ```
 # Auther Recomentation, check out: [[Constructor]]
