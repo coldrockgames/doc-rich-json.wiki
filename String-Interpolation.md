@@ -1,0 +1,51 @@
+## Description
+Now things get spicy:) \
+With string interpolations it is possible to create complex RichJson expressions. \
+Not at least, because interpolations can be nested in RichJson!
+
+## Syntax
+**member:** `{ "key": "{#ref:my/path}" }` \
+**key:** _no implementation_
+> [!IMPORTANT]
+> You have to escape`{` and `}` in strings like `{{}` and `{}}`.
+
+## Example
+### Before Applyment
+```JS
+{ // <-- root
+    "some_struct": {
+        "some_value": 30,
+    }
+    "some_string": "World!",
+    "some_path1": "some_struct",
+    "some_path2": "some_value",
+
+    "ref_string1": "Hello {#ref:some_string}",
+    "ref_string2": "#ref:some_struct/{#ref:some_path2}",
+    "ref_string3": "#ref:{#ref:some_path1}/{#ref:some_path2}",
+    "ref_string4": "{#ref:some_struct/{#ref:some_path2}}",
+    "ref_string5": "some_struct.{#ref:some_path2} = {#ref:some_struct/some_value}",
+
+    "escaped": "Hello {{}World!{}}"
+}
+```
+### After Applyment
+```JS
+{ // <-- root
+    "some_struct": {
+        "some_value": 30,
+    }
+    "some_string": "World!",
+    "some_path1": "some_struct",
+    "some_path2": "some_value",
+
+    "ref_string1": "Hello World!",                  // "Hello {#ref:some_string}"
+    "ref_string2": 30,                              // "#ref:some_struct/{#ref:some_path2}"
+    "ref_string3": 30,                              // "#ref:{#ref:some_path1}/{#ref:some_path2}"
+    "ref_string4": 30,                              // "{#ref:some_struct/{#ref:some_path2}}"
+    "ref_string5": "some_struct.some_value = 30",   // "some_struct.{#ref:some_path2} = {#ref:some_struct/some_value}"
+
+    "escaped": "Hello {World!}"                     // "Hello {{}World!{}}"
+}
+```
+# Auther Recomentation, check out: [[Late Apply]]
