@@ -48,4 +48,4 @@ Not at least, because interpolations can be nested in RichJson!
     "escaped": "Hello {World!}"                     // "Hello {{}World!{}}"
 }
 ```
-# Auther Recomentation, check out: [[Late Apply]]
+# Auther Recomentation, check out: [[Late Applyment]]
