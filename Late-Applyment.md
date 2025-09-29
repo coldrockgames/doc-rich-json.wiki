@@ -22,8 +22,8 @@ Just call the `rich_json_apply` function:
 /// @returns {struct} _struct
 function rich_json_apply(_struct, _add_to_cache = true, _cryptkey = FILE_CRYPT_KEY) {
 ```
-**2. Automaticly** \
-When using the raptor `instace_create` function or the SKIN System the Late Applyment is done automaticly.
+**2. Automaticlly** \
+When using the raptor `instace_create` function or the SKIN System the Late Applyment is done automaticlly.
 ### That's it?
 **Of course not!** What makes this feature a real brain breaker is that commands can be influenced by late apply commands. \
 Moreover, features like [[Constructor]] and [[Interface]] have also late apply possibilities, but we will come to that later. \
