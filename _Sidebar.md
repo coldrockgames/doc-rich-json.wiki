@@ -9,7 +9,7 @@
 * [[Command Piping]]
 * [[Array Access]]
 * [[String Interpolation]]
-* [[Late Apply]]
+* [[Late Applyment]]
 * Json Key Only
   * [[Constructor]]
   * [[Inheritance]]
