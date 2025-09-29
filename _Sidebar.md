@@ -14,6 +14,7 @@
   * [[Constructor]]
   * [[Inheritance]]
   * [[Interface]]
+  * [[Advanced Key Syntax]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
