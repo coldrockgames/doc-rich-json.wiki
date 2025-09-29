@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Configuration]]
 * [[Demo Video]]
-* [[Best Practises]]
+* [[Best Practices]]
 ## Technical Concepts
 * [[Command Categories]]
 * [[Command Batching]]
