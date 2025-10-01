@@ -31,8 +31,8 @@
   * [[#bgr]]
   * [[#hsv]]
 ## Late Apply Commands
-* [[#self]]
 * [[#twin]]
+* [[#self]]
 * [[#invoke]]
 * [[#choose]]
 ## Modules
