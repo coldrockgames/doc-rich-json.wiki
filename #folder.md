@@ -15,7 +15,7 @@ The path must be absolute, starting from the datafiles folder inside your projec
 
 ```JS
 { // <-- root
-    // in the above line the `#folder` command is going to read all JSON files fo named `default_skin`
+    // In the line below, the `#folder` command will read all JSON files from the folder named `skins`
     "ref_folder": "#folder:skins"
 }
 ```
@@ -30,4 +30,4 @@ The path must be absolute, starting from the datafiles folder inside your projec
     }
 }
 ```
-# Auther Recomentation, check out: [[#join]]
+# Author’s Recommendation: [[#join]]
