@@ -4,18 +4,18 @@ Because of the varying timing of resolution, this feature can become quite compl
 
 ## When does RichJSON resolve?
 ### Normal Applyment
-When reading any JSON file with Raptor (including **LG** and **RACE**),  
+When reading any JSON file with raptor (including **LG** and **RACE**),  
 RichJson temporarily disables certain commands so they can be handled later during **Late Applyment**.  
 
 **Disabled Commands:**    
 `#self`, `#twin`, `#invoke`, `#choose`, `#script`, `#find`, `#spawn`, `#states`, `#ui_root`, `#ui` \
-After reading any JSON file with the raptor, these commands are going to be enabled again.
+After reading any JSON file with raptor, these commands are going to be enabled again.
 ### Late Applyment
-In order to process the Late Applyment, the data struct simply needs to be resolved again. \
-Therefore there are two options:
+To process the **Late Applyment**, the data struct must be resolved again.  
+There are two options:
 
-**1. Manuelly** \
-Just call the `rich_json_apply` function:
+**1. Manually** \
+Call the `rich_json_apply` function:
 ```JS
 /// @func rich_json_apply(_struct, _add_to_cache = true, _cryptkey = FILE_CRYPT_KEY)
 /// @desc Resolves RichJson expressions when contained in _struct
@@ -26,7 +26,7 @@ Just call the `rich_json_apply` function:
 function rich_json_apply(_struct, _add_to_cache = true, _cryptkey = FILE_CRYPT_KEY) {
 ```
 **2. Automatically** \
-When using the raptor `instace_create` function or the SKIN System the Late Applyment is done automatically.
+When using the raptor `instace_create` function or the SKIN System, Late Applyment happens automatically.
 ### That's it?
 **Of course not!** What makes this feature a real brain breaker is that commands can be influenced by late apply commands. \
 Moreover, features like [[Constructor]] and [[Interface]] have also late apply possibilities, but we will come to that later. \
