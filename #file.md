@@ -1,6 +1,6 @@
 ## Description
-The `#file` command simply reads a JSON file and assigns it to the given member. \
-Check out the raptor `file_read_struct` function [here](https://github.com/coldrockgames/gml-raptor/wiki/File-Access-%28Sync-Async%29).
+The `#file` command reads a **JSON file** and assigns its contents to the given member. \
+For reference, see also the Raptor function `file_read_struct`[here](https://github.com/coldrockgames/gml-raptor/wiki/File-Access-%28Sync-Async%29).
 > [!NOTE]
 > The `#file` command can only be used to read a JSON file that has a root struct. \
 > Therefore JSON files with a array as root would not work!
