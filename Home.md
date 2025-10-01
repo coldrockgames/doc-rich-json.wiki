@@ -20,7 +20,7 @@ designed to make your game data highly modular and modifiable on the fly.
   * choose a value randomly (gml `choose` function)
   * defining colors (gml constants, rgb, bgr, hsv and scribble colors)
   * coping of JSON objects/files/folders
-  * merging folders to one signle JSON object
+  * merging folders to one single JSON object
   * referencing scriptor scripts as callback functions
   * defining Collage sprite sheets
   * defining raptor UI trees
