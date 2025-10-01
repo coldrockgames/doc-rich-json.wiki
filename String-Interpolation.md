@@ -7,7 +7,8 @@ This feature becomes especially powerful because **interpolations can be nested*
 **member:** `{ "key": "{#ref:my/path}" }` \
 **key:** _no implementation_
 > [!IMPORTANT]
-> You have to escape`{` and `}` in strings like `{{}` and `{}}`.
+> You have to escape { and } in strings.  
+Use {{ and }} instead.
 
 ## Example
 ### Before Applyment
