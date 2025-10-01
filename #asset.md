@@ -1,5 +1,5 @@
 ## Description
-The `#asset` command simply resolves a GameMaker asset at runtime. \
+The `#asset` command resolves a **GameMaker asset** at runtime. \
 (game objects, sprites, animation curvs, sounds, scripts, ...)
 > [!NOTE]
 > Asset names are unique in GameMaker, \
