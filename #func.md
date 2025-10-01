@@ -8,7 +8,7 @@ The `#func` command works similar to [[#asset]], but instead of referencing asse
 **member:** `{ "key": "#func:<name>" }` \
 **key:** _no implementation_
 ### Param(s)
-**name:** Case sensitive gml function name.
+**name:** The case-sensitive name of the GML function to reference.
 
 ## Example
 ### Before Applyment
@@ -17,7 +17,7 @@ The `#func` command works similar to [[#asset]], but instead of referencing asse
 function do_something() { ... }
 
 { // <-- root
-    // in the above line the `#func` command is going reference the global function `do_something`
+   // In the line below, the `#func` command will reference the global function `do_something`
     "ref_func": "#func:do_something"
 }
 ```
@@ -27,4 +27,4 @@ function do_something() { ... }
     "ref_func": _function pointer_
 }
 ```
-# Auther Recomentation, check out next: [[#copy]]
+# Author’s Recommendation: Next up: [[#copy]]
