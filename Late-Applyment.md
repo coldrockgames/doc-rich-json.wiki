@@ -26,10 +26,10 @@ Call the `rich_json_apply` function:
 function rich_json_apply(_struct, _add_to_cache = true, _cryptkey = FILE_CRYPT_KEY) {
 ```
 **2. Automatically** \
-When using the raptor `instace_create` function or the SKIN System, Late Applyment happens automatically.
-### Why is this important?
-**The tricky part is that commands can be influenced by late apply commands.\
-In addition, features like [[Constructor]] and [[Interface]] also have late apply behavior, which will be covered later.\
+When using the raptor `instace_create` function or the SKIN System, Late Applyment happens automatically in the create event, provided by the _raptorBase.
+### Why is it important to understand Late Applyment?
+Because the tricky part is that commands can be influenced by late apply commands, which can be complex sometimes. \
+In addition, features like [[Constructor]] and [[Interface]] also have late apply behavior, which will be covered later. \
 
 > [!IMPORTANT]
 > The following examples are not [[Best Practices]].  
