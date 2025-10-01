@@ -7,7 +7,7 @@ Because of the varying timing of resolution, this feature can become quite compl
 When reading any JSON file with Raptor (including **LG** and **RACE**),  
 RichJson temporarily disables certain commands so they can be handled later during **Late Applyment**.  
 **Disabled Commands:**    
-`#self`, `#twin`, `#invoke`, `#choose`, `#script`, `#find`, `#spawn`, `#states`, `#ui_root`, `#ui`[[#ui]] \
+`#self`, `#twin`, `#invoke`, `#choose`, `#script`, `#find`, `#spawn`, `#states`, `#ui_root`, `#ui` \
 After reading any JSON file with the raptor, these commands are going to be enabled again.
 ### Late Applyment
 In order to process the Late Applyment, the data struct simply needs to be resolved again. \
