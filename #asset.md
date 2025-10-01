@@ -28,4 +28,4 @@ This includes assets such as game objects, sprites, animation curves, sounds, sc
     "ref_asset": _runtime asset id_
 }
 ```
-# Auther Recomentation, check out: [[#file]]
+# Author’s Recommendation: [[#file]]
