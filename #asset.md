@@ -10,7 +10,7 @@ This includes assets such as game objects, sprites, animation curves, sounds, sc
 **member:** `{ "key": "#asset:<name>" }` \
 **key:** _no implementation_
 ### Param(s)
-**name:** Case sensitiv name of the asset you want to reference.
+**name:** The case-sensitive name of the asset you want to reference.
 
 ## Example
 ### Before Applyment
