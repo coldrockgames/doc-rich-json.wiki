@@ -8,7 +8,8 @@ designed to make your game data highly modular and modifiable on the fly.
 > A `raptor Pro` License is required.
 
 ## Key Features
-* RichJSON is not violating any JSON format conventions which means it can be read by any JSON parser/editor.
+* RichJSON does not violate any JSON format conventions,  
+which means it can still be read by any standard JSON parser or editor.  
 * What makes RichJSON special against normal JSON files is its modularity which can be achieved by using the following features:
   * referencing JSON objects/files/folders and GameMaker assets/globals
   * inheriting JSON objects/files/folders
