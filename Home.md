@@ -3,8 +3,7 @@
 `RichJSON` is a powerful extension of the JSON format, \
 designed to make your game data highly modular and modifiable on the fly.
 
-> [!NOTE]
-> Please note:  
+> [!NOTE] 
 > RichJSON is **not MIT Licensed** and **not Freeware**.\
 > A `raptor Pro` License is required.
 
