@@ -1,8 +1,8 @@
 ## Description
-Let us summarize all JSON key features real quick:
+Let us summarize all **JSON key features** real quick:
 
 ### 1. [[Key Command|Command Categories]]
-The Key Command is a simple RichJson command that takes a struct as input. \
+A simple RichJSON command that takes a struct as input: \
 `"#<command_name>:key": { ...params... }`
 
 ### 2. [[Constructor]]
