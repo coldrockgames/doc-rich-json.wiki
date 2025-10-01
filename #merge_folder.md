@@ -11,9 +11,9 @@ but instead of referencing individual structs or arrays, it merges **all files c
 ## Example
 ### Before Applyment
 ```JS
-// For sake of simplicity:
-// Let us assume that the folder named 'normal_spider' located in 'monsters'
-// has the following files contained:
+// For the sake of simplicity:
+// Let's assume that the folder named 'normal_spider' located in 'monsters'
+// contains the following files:
 // - definition.json
 {
     "name": "=lg/path/to/name",
