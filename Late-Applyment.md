@@ -27,14 +27,13 @@ function rich_json_apply(_struct, _add_to_cache = true, _cryptkey = FILE_CRYPT_K
 ```
 **2. Automatically** \
 When using the raptor `instace_create` function or the SKIN System, Late Applyment happens automatically.
-### That's it?
-**Of course not!** What makes this feature a real brain breaker is that commands can be influenced by late apply commands. \
-Moreover, features like [[Constructor]] and [[Interface]] have also late apply possibilities, but we will come to that later. \
-**Okay, so what's the deal than?** _you may ask_ \
-We found that there can be many situations in development where this feature can be quite handy. \
-Let me demonstrate some usecases with the following examples...
+### Why is this important?
+**The tricky part is that commands can be influenced by late apply commands.\
+In addition, features like [[Constructor]] and [[Interface]] also have late apply behavior, which will be covered later.\
+
 > [!IMPORTANT]
-> Again these examples are not intended to show you [[Best Practices]].
+> The following examples are not [[Best Practices]].  
+> They are only intended to demonstrate possible use cases.
 
 ## Example 1 Random Monsters
 ### Before Applyment
