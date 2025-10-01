@@ -55,4 +55,4 @@ function ILoggable() constructor {
     }
 }
 ```
-# Author Recommendation: [[Advanced Key Syntax]]
+# Author's Recommendation: [[Advanced Key Syntax]]
