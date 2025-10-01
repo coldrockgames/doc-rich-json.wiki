@@ -6,7 +6,7 @@ A simple RichJSON command that takes a struct as input: \
 `"#<command_name>:key": { ...params... }`
 
 ### 2. [[Constructor]]
-The Constructor is going to be called and joined with the given struct. \
+The Constructor called and joined with the given struct: \
 **normal:** `{ "key=<class_name>": { ... } }` \
 **late:** `{ "key==<class_name>": { ... } }`
 
