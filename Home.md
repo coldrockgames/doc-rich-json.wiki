@@ -4,7 +4,8 @@
 designed to make your game data highly modular and modifiable on the fly.
 
 > [!NOTE]
-> Please note: RichJSON is not MIT Licensed and not a Freeware.\
+> Please note:  
+> RichJSON is **not MIT Licensed** and **not Freeware**.\
 > A `raptor Pro` License is required.
 
 ## Key Features
