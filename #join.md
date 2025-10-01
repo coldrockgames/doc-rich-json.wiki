@@ -7,7 +7,8 @@ It is used to **merge structs or arrays**.
 **mem:** `{ "key": "#join:<references>" }` \
 **key:** _no implementation_
 ### Param(s)
-**references:** Define which structs or arrays are going to be joined like 'path/to/struct1, path/to/struct2, ... path/to/structx'.
+**references:** Define which structs or arrays are going to be joined , e.g.:
+path/to/struct1, path/to/struct2, ..., path/to/structX.
 
 ## Example
 ### Before Applyment
