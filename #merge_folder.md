@@ -43,8 +43,8 @@ but instead of referencing individual structs or arrays, it merges **all files c
 ```
 ### After Applyment
 > [!NOTE]
-> Keep in mind that this is only an example, not a best practise guid. \
-> There are better ways to handle stuff like that.
+> This is only a simplified example, not a best-practice guide. \
+> There are usually better ways to structure and manage your data, depending on your use case.
 
 ```JS
 {
@@ -64,4 +64,4 @@ but instead of referencing individual structs or arrays, it merges **all files c
     }
 }
 ```
-# Auther Recomentation, check out next: [[#func]]
+# Author’s Recommendation: Next up: [[#func]]
