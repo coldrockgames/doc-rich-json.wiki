@@ -1,22 +1,25 @@
 ## Description
-So now you are able to modulary define your game data in JSON files, but there is still something missing, don't you think? \
-And we thought so too, as a game developer you absolutly want to have data classes in your game logic and wouldn't it be great if you could directly use them in JSON? \
-If that's the case, than start by understanding the following two types of constructors:
+By now you can modulary define your game data in JSON files, but something is still missing, right? \
+As a game developer, you absolutely want to have **data classes** in your game logic.  
+Wouldn't it be great if you could use them **directly in JSON**? \
+
+That's exactly what **Constructors** are for.
+There are two types of constructors you need to understand:
 
 **1. Normal Constructor** \
-The Normal Constructor is going to be called instantly when RichJson is resolved. (`file_read_struct` or `rich_json_apply`)
+Called instantly when RichJSON is resolved (e.g. via `file_read_struct` or `rich_json_apply`)
 
 **2. Late Apply Constructor** \
-The Late Apply Constructor is going to be called at [[Late Applyment]].
+Called later during [[Late Applyment]].
 
 ## Syntax
 **mem:** _no implementation_ \
 **key (normal):** `{ "key=<class_name>": { ... } }` \
 **key (late):** `{ "key==<class_name>": { ... } }`
 ### Param(s)
-**class_name:** Name of the class that is going to be constructed.
+**class_name:** The name of the class that will be constructed.
 > [!IMPORTANT]
-> Constructor parameters can not be used.
+> Constructor parameters cannot be used.
 
 ## Example
 ### Before Applyment
@@ -41,4 +44,4 @@ function DataClass() : constructor {
     }
 }
 ```
-# Auther Recomentation, check out: [[Inheritance]]
+# Author's Recommendation: [[Inheritance]]
