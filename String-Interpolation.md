@@ -1,7 +1,7 @@
 ## Description
-Now things get spicy:) \
-With string interpolations it is possible to create complex RichJson expressions. \
-Not at least, because interpolations can be nested in RichJson!
+Now things get interesting   
+With **string interpolation**, it is possible to create **complex RichJson expressions**.  
+This feature becomes especially powerful because **interpolations can be nested** in RichJson!
 
 ## Syntax
 **member:** `{ "key": "{#ref:my/path}" }` \
