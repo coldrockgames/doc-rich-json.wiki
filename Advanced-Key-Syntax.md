@@ -22,7 +22,7 @@ Interfaces allow you to implement multiple interfaces at once, applied from left
 
 ## Using Features Together
 ### And now what?
-It’s not a coincidence that these features are listed here — because yes, you can use them all at once.  
+It’s not a coincidence that these features are listed here because yes, you can use them all at once.  
 But be careful: these features can only be combined in the correct order.
 Let me give you some examples:
 
