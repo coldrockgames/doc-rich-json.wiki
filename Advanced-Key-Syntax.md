@@ -104,4 +104,4 @@ function ILoggable() constructor {
 }
 ```
 
-# Now its time for some late apply commands, start with: [[#twin]]
+# Now it’s time to dive into the late apply commands, starting with: [[#twin]]
