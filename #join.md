@@ -23,7 +23,7 @@ It is used to **merge structs or arrays**.
         "some_string": "Hello World!",
         "some_number": 404
     },
-    // in the above line the `#join` command is going to join the members `first_struct` and 'second_struct'
+    / In the line below, the `#join` command will join the members `first_struct` and `second_struct`
     "join_first_second": "#join:first_struct, second_struct",
     "join_second_first": "#join:second_struct, first_struct",
     "join_some_arrays1": "#join:first_struct/some_array, second_struct/some_array",
