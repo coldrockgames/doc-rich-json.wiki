@@ -20,10 +20,10 @@ Interfaces allow you to implement multiple interfaces at once, applied from left
 **normal:** `{ "key;MyInterface1, MyInterface2, ... <interfaces>": { ... } }` \
 **late:** `{ "key;;MyInterface1, MyInterface2, ... <interfaces>": { ... } }`
 
-### So now what?
-And of course its not a coincident that the above features are listed. **Now things get awesome!** _and a little complicated hihi_ \
-Its absolutly possible to use these features **all at once**. Yep, all at once. \
-**But be carefull, its only ever allowed to use these features in order!**
+## Using Features Together
+### And now what?
+It’s not a coincidence that these features are listed here — because yes, you can use them all at once.  
+But be careful: these features can only be combined in the correct order.
 Let me give you some examples:
 
 ## Examples
