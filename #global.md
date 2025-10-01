@@ -40,4 +40,4 @@ global.some_global = {
     }
 }
 ```
-# Auther Recomentation, check out: [[#asset]]
+# Author’s Recommendation: check out: [[#asset]]
