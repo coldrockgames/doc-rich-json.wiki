@@ -1,0 +1,37 @@
+## Description
+The `#twin` command works like [[#copy]] command, except for the fact that it is a [[Late Applyment]]. \
+It is used to recursively clone structs or arrays.
+
+## Syntax
+**member:** `{ "key": "#copy:<path>" }` \
+**key:** _no implementation_
+### Param(s)
+**path:** Define the path to a member like this 'my/path/to/member', this member is going to be cloned.
+
+## Example
+### Before Applyment
+```JS
+{ // <-- root
+    "some_struct": {
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
+    },
+    // in the above line the `#copy` command is going to deep copy the member `some_struct` and its children
+    "copy_struct": "#copy:some_struct"
+}
+```
+### After Applyment
+```JS
+{
+    "some_struct": {
+        "some_array": [ 0, 1, 2, 3 ],
+        "some_string": "hi I am a string:)"
+    },
+
+    "copy_struct": {                          // <-- new struct reference (copy_struct != some_struct)
+        "some_array": [ 0, 1, 2, 3 ],         // <-- new array reference (copy_struct.some_array != some_struct.some_array)
+        "some_string": "hi I am a string:)"
+    },
+}
+```
+# Auther Recomentation, check out: [[Command Batching]]
