@@ -35,4 +35,4 @@ The specified member (including all its children) will be cloned.
     },
 }
 ```
-# Auther Recomentation, check out: [[Command Batching]]
+# Author's Recommendation: [[Command Batching]]
