@@ -6,7 +6,8 @@ For further reference, see also the Raptor function `directory_read_data_tree` [
 **member:** `{ "key": "#folder:<path>" }` \
 **key:** _no implementation_
 ### Param(s)
-**path:** Define the path to a folder file like this 'my/path/to/folder', the path needs to be absolut starting from 'datafiles' folder located in your project folder.
+**path:** Defines the path to a folder, e.g. my/path/to/folder.
+The path must be absolute, starting from the datafiles folder inside your project directory.
 
 ## Example
 ### Before Applyment
