@@ -16,7 +16,7 @@ They are joined from left to right, and finally the given struct is joined as we
 `{ "key::#ref:path/to/struct, #file:path/to/file, ... <commands>": { ... } }`
 
 ### 4. [[Interface]]
-And last but not least the Interface feature allows you to implement multiple interfaces at once, starting from left ro right. \
+Interfaces allow you to implement multiple interfaces at once, applied from left to right:   \
 **normal:** `{ "key;MyInterface1, MyInterface2, ... <interfaces>": { ... } }` \
 **late:** `{ "key;;MyInterface1, MyInterface2, ... <interfaces>": { ... } }`
 
