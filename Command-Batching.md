@@ -7,7 +7,7 @@ In particular, it provides opportunities for **RichJson modules**.
 **member:** `{ "key": "#first#second#third:<params>" }` \
 **key:** `"#first#second#third:key": { ... }`
 > [!NOTE]
-> The commands are executed in order, each using the result of the previous command (if available).
+> The commands are executed in order, each using the result of the previous command (if available)
 
 ## Example
 ### Before Applyment
