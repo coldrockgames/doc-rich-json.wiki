@@ -11,8 +11,8 @@ The Constructor called and joined with the given struct: \
 **late:** `{ "key==<class_name>": { ... } }`
 
 ### 3. [[Inheritance]]
-The Inheritance is basicly a concatination of RichJson commands, that are going to be joined together, starting from left to right. \
-And finaly the given struct is going to be joined. \
+Inheritance is basically a concatenation of RichJSON commands.
+They are joined from left to right, and finally the given struct is joined as well: \
 `{ "key::#ref:path/to/struct, #file:path/to/file, ... <commands>": { ... } }`
 
 ### 4. [[Interface]]
