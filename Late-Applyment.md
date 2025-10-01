@@ -58,7 +58,7 @@ var init_data = file_read_struct("monsters/spider.json");
 ### After Late Applyment
 ```JS
 // somewhere in gml code:
-// Since instance_create automaticly resolves RichJson, the following spiders are going to have random sprites.
+// Since instance_create automatically resolves RichJson, the spiders will get random sprites:
 var spider1 = instance_create(20, 20, Spider, init_data);
 var spider2 = instance_create(20, 40, Spider, init_data);
 var spider3 = instance_create(20, 60, Spider, init_data);
