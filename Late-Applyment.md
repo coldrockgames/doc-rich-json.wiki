@@ -1,7 +1,6 @@
 ## Description
-If [[String Interpolation]] was not a big deal for you, than Late Applyment is for you. \
-Due to the varying timing of resolvement, this can become quite complex. What do we mean by that? \
-First we have to understand when RichJson is resolving expressions: \
+If **String Interpolation** wasn’t challenging enough, then **Late Applyment** is for you.  
+Because of the varying timing of resolution, this feature can become quite complex. 
 ### Normal Applyment
 When reading any JSON file with the raptor (this also includes LG and RACE), \
 RichJson is disabling some commands in order to make these commands available for the Late Applyment. \
