@@ -9,7 +9,7 @@ For reference, see also the Raptor function `file_read_struct`[here](https://git
 **member:** `{ "key": "#file:<path>" }` \
 **key:** _no implementation_
 ### Param(s)
-**path:** Define the path to a JSON file like this 'my/path/to/file', the path needs to be absolut starting from 'datafiles' folder located in your project folder.
+**path:** Define the path to a JSON file like this 'my/path/to/file', the path must be absolute, starting from the 'datafiles' folder inside your project directory.
 
 ## Example
 ### Before Applyment
