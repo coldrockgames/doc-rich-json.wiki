@@ -19,7 +19,7 @@ global.some_global = {
 };
 
 { // <-- root
-    // in the above line the `#global` command is going reference the global variable `some_global`
+    // in the above line the `#global` command is going to reference the global variable `some_global`
     "ref_global": "#global:some_global",
     "ref_array": "#global:some_global/some_array",
     "ref_struct": "#global:some_global/some_struct"
