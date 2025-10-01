@@ -46,7 +46,7 @@ In addition, features like [[Constructor]] and [[Interface]] also have late appl
 ```
 ### After Normal Applyment
 > [!NOTE]
-> The [[#asset]] command is not resolved because of the late apply command [[#choose]].
+> The [[#asset]] command is not resolved because of the late apply command [[#choose]]
 ```JS
 // somewhere in gml code:
 var init_data = file_read_struct("monsters/spider.json");
@@ -73,7 +73,7 @@ var spider3 = instance_create(20, 60, Spider, init_data);
 // Image you want to make some preprocessing
 // spider.json
 {
-    // the function 'calculate_health_points' is initialized in the create event of the spieder object
+    // the function 'calculate_health_points' is initialized in the create event of the spider object
     "hp": "#self#invoke:calculate_health_points"
 }
 ```
@@ -138,4 +138,4 @@ var spider = instance_create(20, 20, Spider, init_data);
     "stats_text": "Name: Spider \n HP: 30"
 }
 ```
-# Auther Recomentation, check out: [[Constructor]]
+# Author’s Recommendation: [[Constructor]]
