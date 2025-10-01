@@ -1,8 +1,8 @@
 ## Description
-The `#func` command acts very similar to the [[#asset]] command, despite the fact that it is used to reference global functions.
+The `#func` command works similar to [[#asset]], but instead of referencing assets, it is used to **reference global functions**.
 > [!IMPORTANT]
-> Why not using the `#asset` command you may ask? \
-> Its because the `#asset` command does not check whether it is a function.
+> Why not simply use the `#asset` command you may ask? \
+> Because the `#asset` command does not verify whether the given reference is actually a **function**.
 
 ## Syntax
 **member:** `{ "key": "#func:<name>" }` \
