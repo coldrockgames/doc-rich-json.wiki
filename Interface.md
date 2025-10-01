@@ -1,13 +1,14 @@
 ## Description
-There is one last puzzel part in order four you to start using all key command features. Since we love interfaces and GML simply dose not have something similar we implemented someting close to intefaces. \
-**Recommendation:** Check out the raptor [Interface](https://github.com/coldrockgames/gml-raptor/wiki/Interfaces) wiki and than come back to this page. \
-Since there are two types of [[Constructors|Constructor]], we implemented two types of interfaces as well:
+There is one last missing puzzle piece before you can start using all key command features.  
+Since we love **interfaces** and GML does not natively support anything similar we implemented something close to intefaces in RichJSON.   \
+**Recommendation:** Check out the raptor [Interface](https://github.com/coldrockgames/gml-raptor/wiki/Interfaces) wiki, and then come back to this page. \
+Just like with [[Constructors|Constructor]], RichJSON provides **two types of Interfaces**:
 
 **1. Normal Interface** \
-The Normal Interface is going to be called instantly when RichJson is resolved. (`file_read_struct` or `rich_json_apply`)
+Called instantly when RichJSON is resolved. (e.g. via `file_read_struct` or `rich_json_apply`)
 
 **2. Late Apply Interface** \
-The Late Apply Interface is going to be called at [[Late Applyment]].
+Called later during [[Late Applyment]].
 
 
 ## Syntax
@@ -40,7 +41,7 @@ function ILoggable() constructor {
 ```
 ### After Applyment
 > [!NOTE]
-> How the interface and the `ctor` function implemented everything as specified.
+> The interface and the `ctor` function implemented everything as specified
 ```JS
 {
     "interface_struct": {
@@ -54,4 +55,4 @@ function ILoggable() constructor {
     }
 }
 ```
-# Auther Recomentation, check out: [[Advanced Key Syntax]]
+# Author Recommendation: [[Advanced Key Syntax]]
