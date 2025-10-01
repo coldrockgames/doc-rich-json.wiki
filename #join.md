@@ -65,4 +65,4 @@ It is used to **merge structs or arrays**.
     "join_some_arrays2": [ 4, 0, 1, 2, 3 ]        // "#join:second_struct/some_array, first_struct/some_array"
 }
 ```
-# Auther Recomentation, check out: [[#merge_folder]]
+# Author’s Recommendation: [[#merge_folder]]
