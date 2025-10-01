@@ -29,7 +29,7 @@ Let me give you some examples:
 ## Examples
 ### Before Applyment
 > [!IMPORTANT]
-> If you want to know whath `#twin` does, check out this [[page|#twin]].
+> If you want to know what `#twin` does, check out this [[page|#twin]].
 
 ```JS
 function Coord2() constructor {
