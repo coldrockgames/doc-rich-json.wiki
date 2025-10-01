@@ -1,6 +1,7 @@
 ## Description
-The `#join` command is a combination of the [[#ref|#ref (reference)]] command and the raptor function [struct_join](https://github.com/coldrockgames/gml-raptor/wiki/Little-Helpers). \
-It is used for joining structs or arrays. Notice that arrays are joined different in comparison to structs!
+The `#join` command combines the functionality of the [[#ref|#ref (reference)]] command and the raptor function [struct_join](https://github.com/coldrockgames/gml-raptor/wiki/Little-Helpers). \
+It is used to **merge structs or arrays**.  
+⚠️ Note: Arrays are joined differently compared to structs!
 
 ## Syntax
 **mem:** `{ "key": "#join:<references>" }` \
