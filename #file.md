@@ -28,12 +28,11 @@ For reference, see also the Raptor function `file_read_struct`[here](https://git
 }
 ```
 > [!IMPORTANT]
-> If the given JSON file contains RichJson commands, \
-> those will be resolved as well.
+> If the given JSON file contains RichJson commands, those will be resolved as well.
 > Quite handy right? ;)
 
 This command allows you to build a highly modular file structure without changing a single line of GML code! \
 For example, you can have one master file that references multiple other data files.
 And it gets even better when combined with the [#folder](https://github.com/coldrockgames/doc-rich-json/wiki/%23file/_edit#folder)
  command!
-# Auther Recomentation, check out: [[#folder]]
+# Author’s Recommendation: [[#folder]]
