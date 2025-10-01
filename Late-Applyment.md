@@ -46,7 +46,7 @@ In addition, features like [[Constructor]] and [[Interface]] also have late appl
 ```
 ### After Normal Applyment
 > [!NOTE]
-> The [[#asset]] command was not resolved due to the late apply command [[#choose]].
+> The [[#asset]] command is not resolved because of the late apply command [[#choose]].
 ```JS
 // somewhere in gml code:
 var init_data = file_read_struct("monsters/spider.json");
