@@ -1,6 +1,8 @@
 ## Description
-When used right, this is where the real magic happens, its one of the main reasons why RichJson is so highly modular and redundancy saving. \
-Let me present to you RichJson's **Mulit Inheritance**!
+When used correctly, this is where the real magic happens.  
+Inheritance is one of the main reasons why **RichJSON** is so highly modular and efficient at reducing redundancy. \  
+
+Let me introduce you to you **RichJSON's Multi Inheritance**!
 
 ## Syntax
 **mem:** _no implementation_ \
@@ -11,7 +13,7 @@ Let me present to you RichJson's **Mulit Inheritance**!
 ## Example
 ### Before Applyment
 > [!NOTE]
-> [[#ref|#ref (reference)]] can be left out.
+> [[#ref|#ref (reference)]] can be omitted
 ```JS
 // some_file.json
 {
@@ -35,9 +37,13 @@ Let me present to you RichJson's **Mulit Inheritance**!
 ```
 ### After Applyment
 > [!IMPORTANT]
-> Inheritance may has some similarities to the [[#join]] command, \
-> but keep in mind that RichJson Inheritance acts a lot diffrent when it comes to reference data types. \
-> In particular, child structs will **never** have references to parten members.
+> Inheritance may appear similar to the [[#join]] command, \
+> but keep in mind that RichJSON Inheritance behaves very differently when it comes to reference data types \
+
+> In particular:
+>* Child structs will **never** directly reference parent members
+>* Instead, values are copied, ensuring independence from the parent
+> 
 ```JS
 // some_file.json
 {
