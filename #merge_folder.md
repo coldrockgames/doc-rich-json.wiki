@@ -36,7 +36,7 @@ but instead of referencing individual structs or arrays, it merges **all files c
     }
 }
 
-// And that there is a master file that merges the 'normal_spider' folder:
+// And here is the master file that merges the folder:
 { // <-- root
     "normal_spider": "#merge_folder:monsters/normal_spider",
 }
