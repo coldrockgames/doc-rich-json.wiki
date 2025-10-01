@@ -32,11 +32,11 @@ It is used to **merge structs or arrays**.
 ```
 ### After Applyment
 > [!NOTE]
-> When joining structs, the left-hand struct loses against the right-hand struct.
+> When joining structs, the left-hand struct loses against the right-hand struct.\
 In other words: \
 > left < right \
-> `"#join:first_struct, second_struct"`
->This means that if both structs contain the same key, the values of the right struct will overwrite those of the left.
+> `"#join:first_struct, second_struct"`\
+> This means that if both structs contain the same key, the values of the right struct will overwrite those of the left.
 
 ```JS
 {
