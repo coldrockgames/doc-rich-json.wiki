@@ -49,4 +49,4 @@ Use `{{` and `}}` instead.
     "escaped": "Hello {World!}"                     // "Hello {{}World!{}}"
 }
 ```
-# Auther Recomentation, check out: [[Late Applyment]]
+# Author’s Recommendation: [[Late Applyment]]
