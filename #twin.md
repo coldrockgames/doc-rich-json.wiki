@@ -38,7 +38,7 @@ var obj = instance_create(20, 20, "Layer", Spider, init); // 0003
 > but members with reference types are still normaly referenced.
 
 ### So far nothing special, right?
-But exactly this behaviour was our problem, since you **mostly not want** your runtime data referenced by every object that is going to be created, you rather want to give every object its own unique runtime data. In order to fix that, we made the `#twin` clone the given struct at [[Late Applyment]] and since all members (including the twin struct) get transfared into a new struct (new reference), there is no way that the than cloned twin struct is going to be refernced by the init struct. (If you want, `#twin` overrides the reference of the member which has been transfared.)
+But exactly this behaviour was our problem, since you **mostly not want** your runtime data referenced by every object that is going to be created, you rather want to give every object its own unique runtime data. In order to fix that, we made the `#twin` clone the given struct at [[Late Applyment]] and since all members (including the twin struct) get transfared into a new struct (new reference), there is no way that the than cloned twin struct is going to be refernced by the init struct. (So in reality `#twin` overrides the reference of the member which has been transfared by cloning and assigning it to the original member which has been previously transferred.)
 > [!IMPORTANT]
 > Keep in mind that this behaviour is only happening when using the `#twin` command directly in the init struct, \
 > since only the init struct (root struct) is getting swapped with the actual object. \
