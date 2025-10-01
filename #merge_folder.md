@@ -1,5 +1,5 @@
 ## Description
-The `#merge_folder`command acts very similar to the [[#join]] command, despite the fact that it is used to join all files of the referenced folder.
+The `#merge_folder`command works very similar to the [[#join]] command, \ but instead of referencing individual structs or arrays, it merges **all files contained in a referenced folder** into a single struct.
 
 ## Syntax
 **mem:** `{ "key": "#merge_folder:<path>" }` \
