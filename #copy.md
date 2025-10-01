@@ -6,7 +6,8 @@ It is used to **recursively clone structs or arrays**.
 **member:** `{ "key": "#copy:<path>" }` \
 **key:** _no implementation_
 ### Param(s)
-**path:** Define the path to a member like this 'my/path/to/member', this member is going to be cloned.
+**path:** Define the path to a member, e.g. 'my/path/to/member'.  
+The specified member (including all its children) will be cloned.
 
 ## Example
 ### Before Applyment
