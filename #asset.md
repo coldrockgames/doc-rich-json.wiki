@@ -18,7 +18,7 @@ This includes assets such as game objects, sprites, animation curves, sounds, sc
 
 ```JS
 { // <-- root
-    // in the above line the `#asset` command is going to reference the sprite named `sprDefaultButton`
+    // In the line below, the `#asset` command will reference the sprite named `sprDefaultButton`
     "ref_asset": "#asset:sprDefaultButton"
 }
 ```
