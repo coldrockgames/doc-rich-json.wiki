@@ -1,6 +1,7 @@
 ## Description
-The command piping works very similar to [[Command Batching]], in fact its like batching with params for each command (batch). \
-When used right, this feature becomes very powerfull.
+**Command piping** works very similarly to [[Command Batching]]  
+In fact, it is like batching, but with **separate parameters for each command** in the chain.  
+When used correctly, this feature becomes very powerful.
 
 ## Syntax
 **member:** `{ "key": "#first:params|#second:params|#third:params" }` \
@@ -9,7 +10,8 @@ When used right, this feature becomes very powerfull.
 ## Example
 ### Before Applyment
 > [!NOTE]
-> When piping the command `#ref` can be left out like `#file:my/path|without/ref`
+> When using piping the `#ref` command can be omitted.  
+For example:`#file:my/path|without/ref`
 ```JS
 // some_file.json located in 'datafiles'
 {
