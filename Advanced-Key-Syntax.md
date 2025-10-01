@@ -72,7 +72,7 @@ function ILoggable() constructor {
 ```
 ### After Applyment
 > [!NOTE]
-> I did not use any late applyment features, except for the [[#twin]] command.
+> No late applyment features were used here, except for the [[#twin]] command.
 ```JS
 {
      "some_struct": {
