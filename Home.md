@@ -10,14 +10,14 @@ designed to make your game data highly modular and modifiable on the fly.
 ## Key Features
 * RichJSON does not violate any JSON format conventions,  
 which means it can still be read by any standard JSON parser or editor.  
-* What makes RichJSON special against normal JSON files is its modularity which can be achieved by using the following features:
+* What makes RichJSON special compared to normal JSON files is its **modularity**, achieved through features such as:
   * referencing JSON objects/files/folders and GameMaker assets/globals
   * inheriting JSON objects/files/folders
-  * calling of GameMaker constructor functions 
+  * calling GameMaker constructor functions 
   * implementing raptor interfaces
   * using nested string interpolations
-* But there is more than that! RichJson offers a bunch of different commands, which allowes you to use some GameMaker and raptor features like:
-  * finding gameobjects (gml `with` command)
+* But that’s not all! RichJSON also provides a variety of commands, enabling advanced GameMaker and raptor functionality, such as:
+  * finding game objects (gml `with` command)
   * choose a value randomly (gml `choose` function)
   * defining colors (gml constants, rgb, bgr, hsv and scribble colors)
   * coping of JSON objects/files/folders
@@ -25,7 +25,8 @@ which means it can still be read by any standard JSON parser or editor.
   * referencing scriptor scripts as callback functions
   * defining Collage sprite sheets
   * defining raptor UI trees
-* And if that were not enough, there is also the possibility of creating custom modules, in order to implement new commands for your specific usecase. And there will be usecases, I can promise you that ;)
+* And if that weren’t enough, you can also create **custom modules** to implement new commands for your specific use cases.  
+And yes, there *will* be use cases... we promise!
 
 > [!NOTE]
 > Please note: I often used the term JSON object.\
