@@ -4,9 +4,10 @@ Because of the varying timing of resolution, this feature can become quite compl
 
 ## When does RichJSON resolve?
 ### Normal Applyment
-When reading any JSON file with the raptor (this also includes LG and RACE), \
-RichJson is disabling some commands in order to make these commands available for the Late Applyment. \
-**Disabled Commands:** [[#self]], [[#twin]], [[#invoke]], [[#choose]], [[#script]], [[#find]], [[#spawn]], [[#states]], [[#ui_root]], [[#ui]] \
+When reading any JSON file with Raptor (including **LG** and **RACE**),  
+RichJson temporarily disables certain commands so they can be handled later during **Late Applyment**.  
+**Disabled Commands:**    
+`#self`, `#twin`, `#invoke`, `#choose`, `#script`, `#find`, `#spawn`, `#states`, `#ui_root`, `#ui`[[#ui]] \
 After reading any JSON file with the raptor, these commands are going to be enabled again.
 ### Late Applyment
 In order to process the Late Applyment, the data struct simply needs to be resolved again. \
