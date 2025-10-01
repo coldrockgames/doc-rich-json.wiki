@@ -2,9 +2,9 @@
 The `#asset` command resolves a **GameMaker asset** at runtime. \
 This includes assets such as game objects, sprites, animation curves, sounds, scripts, and more.
 > [!NOTE]
-> Asset names are unique in GameMaker, \
-> but they are becoming numbers (ids) at runtime, making it impossible to reference them in JSON. \
-> Therefore we decided to implement an `#asset` command.
+> In GameMaker, asset names are unique. \
+> However, at runtime they are converted into numeric **IDs**, which makes it impossible to reference them directly in JSON.\
+> To address this, RichJson provides the `#asset` command.
  
 ## Syntax
 **member:** `{ "key": "#asset:<name>" }` \
