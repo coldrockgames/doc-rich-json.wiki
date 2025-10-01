@@ -29,9 +29,8 @@ which means it can still be read by any standard JSON parser or editor.
 And yes, there *will* be use cases... we promise!
 
 > [!NOTE]
-> Please note: I often used the term JSON object.\
-> A JSON object is equal to a struct in GameMaker.\
-> For now on I will only use the term struct since its shorter.
+> In this documentation, the term **JSON object** is used interchangeably with **GameMaker struct**.    
+> From now on, we’ll simply use **struct** since it’s shorter and clearer
 
 ## How does it look like?
 ### 1. Just create a JSON file
