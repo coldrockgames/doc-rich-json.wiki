@@ -34,4 +34,4 @@ RichJson allows you to directly **reference elements of arrays** as well.
     "ref_array2": 2                                // "#ref:some_array[0]|some_array[1][0]",
 }
 ```
-# Auther Recomentation, check out: [[String Interpolation]]
+# Author’s Recommendation: [[String Interpolation]]
