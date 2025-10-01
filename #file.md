@@ -17,7 +17,7 @@ For reference, see also the Raptor function `file_read_struct`[here](https://git
 
 ```JS
 { // <-- root
-    // in the above line the `#file` command is going to reade the JSON file named `default_skin`
+    // In the line below, the `#file` command will read the JSON file named `default_skin`
     "ref_file": "#file:skins/default_skin"
 }
 ```
@@ -28,10 +28,12 @@ For reference, see also the Raptor function `file_read_struct`[here](https://git
 }
 ```
 > [!IMPORTANT]
-> If the given JSON file has RichJson commands contained, \
-> these commands are going to be resolved as well! \
+> If the given JSON file contains RichJson commands, \
+> those will be resolved as well. \
 > Quite handy right? ;)
 
-This command gives you the abbility to make your file structure highly modifyable without changing any line of gml code! \
-Since it is now possibly to have one master file that references all other data files. But its getting even better with the `#folder` command!
+This command allows you to build a highly modular file structure without changing a single line of GML code! \
+For example, you can have one master file that references multiple other data files.
+And it gets even better when combined with the [#folder](https://github.com/coldrockgames/doc-rich-json/wiki/%23file/_edit#folder)
+ command!
 # Auther Recomentation, check out: [[#folder]]
