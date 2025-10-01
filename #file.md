@@ -29,7 +29,7 @@ For reference, see also the Raptor function `file_read_struct`[here](https://git
 ```
 > [!IMPORTANT]
 > If the given JSON file contains RichJson commands, \
-> those will be resolved as well. \
+> those will be resolved as well.
 > Quite handy right? ;)
 
 This command allows you to build a highly modular file structure without changing a single line of GML code! \
