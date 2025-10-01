@@ -23,8 +23,8 @@ The reference command is one of the core commands which is the reason why RichJs
 ```
 ### After Applyment
 > [!NOTE]
-> Please do not get confused of the term 'reference' here, \
-> it absolutly depends on the data type, if the given member is going to be realy referenced.
+> The term reference here depends on the data type. \
+> Depending on the type, the given member may or may not be truly referenced.
 ```JS
 {
     "some_struct": {
