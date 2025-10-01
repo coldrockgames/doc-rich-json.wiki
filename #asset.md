@@ -1,6 +1,6 @@
 ## Description
 The `#asset` command resolves a **GameMaker asset** at runtime. \
-(game objects, sprites, animation curvs, sounds, scripts, ...)
+This includes assets such as game objects, sprites, animation curves, sounds, scripts, and more.
 > [!NOTE]
 > Asset names are unique in GameMaker, \
 > but they are becoming numbers (ids) at runtime, making it impossible to reference them in JSON. \
