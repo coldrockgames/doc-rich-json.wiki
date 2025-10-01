@@ -38,8 +38,8 @@ Let me introduce you to you **RichJSON's Multi Inheritance**!
 ### After Applyment
 > [!IMPORTANT]
 > Inheritance may appear similar to the [[#join]] command, \
-> but keep in mind that RichJSON Inheritance behaves very differently when it comes to reference data types \
-
+> but keep in mind that RichJSON Inheritance behaves very differently when it comes to reference data types 
+>
 > In particular:
 >* Child structs will **never** directly reference parent members
 >* Instead, values are copied, ensuring independence from the parent
