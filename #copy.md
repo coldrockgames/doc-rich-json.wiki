@@ -17,7 +17,7 @@ The specified member (including all its children) will be cloned.
         "some_array": [ 0, 1, 2, 3 ],
         "some_string": "hi I am a string:)"
     },
-    // in the above line the `#copy` command is going to deep copy the member `some_struct` and its children
+    // In the line below, the `#copy` command will deep copy the member `some_struct` and all of its children
     "copy_struct": "#copy:some_struct"
 }
 ```
