@@ -30,7 +30,7 @@ And yes, there *will* be use cases... we promise!
 
 > [!NOTE]
 > In this documentation, the term **JSON object** is used interchangeably with **GameMaker struct**.    
-> From now on, we’ll simply use **struct** since it’s shorter and clearer
+> From now on, we’ll simply use **struct** since it’s shorter and clearer.
 
 ## How does it look like?
 ### 1. Just create a JSON file
