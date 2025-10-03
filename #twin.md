@@ -1,5 +1,5 @@
 ## Description
-The `#twin` command works like [[#copy]] command, except for the fact that it is a [[late apply command|Late Applyment]].
+The `#twin` command works like [[#copy]] command, except for the fact that it is a [[late apply command|Late Applying]].
 ### What's the usecase?
 Right away the `#twin` command has some history, and was first implemented for our steam game [ENNEAD](https://www.coldrock.games/www/unannounced.php) due to some reference issues with runtime data, where more than one object shared data with the others and that's exactly why we implemented the command. 
 The usecase is very specific in my opinion, but we keept it as generic as possible,
