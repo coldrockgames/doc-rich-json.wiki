@@ -29,4 +29,4 @@ function do_something() {
 
 ---
 
-### Author’s Recommendation: [[Command Piping]]
+### Author’s Recommendation: next read [[Command Piping]]
