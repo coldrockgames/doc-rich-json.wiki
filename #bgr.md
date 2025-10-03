@@ -10,7 +10,7 @@ The `#bgr` command simply resolves a bgr color at runtime.
 **(r)ed:** Red proportion 0-255 | hex
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 { // <-- root
     // in the above line the `#bgr` command is going to create the bgr color red
@@ -18,11 +18,14 @@ The `#bgr` command simply resolves a bgr color at runtime.
     "color_red_hex": "#bgr:0000FF"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "color_red": _runtime color value_,
     "color_red_hex": _runtime color value_
 }
 ```
-# Auther Recomentation, check out: [[#hsv]]
+
+---
+
+### Author’s Recommendation: next read [[#hsv]]
