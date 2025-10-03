@@ -12,7 +12,7 @@ RichJson temporarily disables certain commands so they can be handled later duri
 After reading any JSON file with raptor, these commands are going to be enabled again.
 
 ### Late Apply
-To process the **Late Applyment**, the data struct must be resolved again.  
+To process **Late Apply**, the data struct must be resolved again.  
 There are two options:
 
 **1. Manually** \
@@ -27,8 +27,9 @@ Call the `rich_json_apply` function:
 function rich_json_apply(_struct, _add_to_cache = true, _cryptkey = FILE_CRYPT_KEY) {
 ```
 **2. Automatically** \
-When using the raptor `instace_create` function or the SKIN System, Late Applyment happens automatically in the create event, provided by the _raptorBase.
-### Why is it important to understand Late Applyment?
+When using the raptor `instance_create` function or the [raptor Skin](https://github.com/coldrockgames/gml-raptor/wiki/UI-Skins) System, Late Apply happens automatically in the create event, provided by [_raptorBase](https://github.com/coldrockgames/gml-raptor/wiki/_raptorBase).
+
+### Why is it important to understand Late Apply?
 Because the tricky part is that commands can be influenced by late apply commands, which can be complex sometimes. \
 In addition, features like [[Constructor]] and [[Interface]] also have late apply behavior, which will be covered later. \
 
