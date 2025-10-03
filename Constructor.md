@@ -10,7 +10,7 @@ There are two types of constructors you need to understand:
 Called instantly when RichJSON is resolved (e.g. via `file_read_struct` or `rich_json_apply`)
 
 **2. Late Apply Constructor** \
-Called later during [[Late Applyment]].
+Called later during [[Late Applying]].
 
 ## Syntax
 **mem:** _no implementation_ \
