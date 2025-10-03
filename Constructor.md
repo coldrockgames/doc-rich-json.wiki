@@ -22,7 +22,7 @@ Called later during [[Late Applying]].
 > Constructor parameters cannot be used.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 function DataClass() : constructor {
      name = undefined;
@@ -35,7 +35,7 @@ function DataClass() : constructor {
     }
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "some_struct": {
@@ -44,4 +44,13 @@ function DataClass() : constructor {
     }
 }
 ```
-# Author's Recommendation: [[Inheritance]]
+
+### What is the difference between normal and late apply constructors?
+Both are `new <class_name>` calls. The difference is in the gml-code of your classes. Some classes might require data to be available in other objects when they get constructed. Imagine some Monster class to be constructed but to calculate the `max_hp` value of that monster, the constructor needs information about the current level, where the Monster shall spawn.
+
+In normal apply the constructor would be called when the file is read. This could be the loading screen or even before the intro scene runs.\
+As a late apply constructor (`==`) the constructor would only be called when `instance_create` happens on the Monster object. And then, the current level and other data is available.
+
+---
+
+### Author’s Recommendation: next read [[Inheritance]]
