@@ -138,4 +138,7 @@ var spider = instance_create(20, 20, Spider, init_data);
     "stats_text": "Name: Spider \n HP: 30"
 }
 ```
-# Author’s Recommendation: [[Constructor]]
+
+---
+
+### Author’s Recommendation: next read [[Constructor]]
