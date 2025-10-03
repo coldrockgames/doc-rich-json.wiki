@@ -8,17 +8,20 @@ The `#color` command simply resolves a [GameMaker color constant](https://manual
 **name:** Case sensitiv name of the color consant you want to reference.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 { // <-- root
     // in the above line the `#color` command is going to reference the color 'c_red'
     "ref_color_red": "#color:c_red"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "ref_color_red": _runtime color value_
 }
 ```
-# Auther Recomentation, check out: [[#rgb]]
+
+---
+
+### Author’s Recommendation: next read [[#rgb]]
