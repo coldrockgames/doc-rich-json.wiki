@@ -1,5 +1,5 @@
 ## Description
-Let us summarize all **JSON key features** real quick:
+Let us summarize all **JSON key features**:
 
 ### 1. [[Key Command|Command Categories]]
 A simple RichJSON command that takes a struct as input: \
