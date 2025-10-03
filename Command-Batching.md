@@ -26,4 +26,7 @@ function do_something() {
     "text": "Hello World!"
 }
 ```
-# Author’s Recommendation: [[Command Piping]]
+
+---
+
+### Author’s Recommendation: [[Command Piping]]
