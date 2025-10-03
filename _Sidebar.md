@@ -7,7 +7,7 @@
 * [[Command Categories]]
 * [[Command Batching]]
 * [[Command Piping]]
-* [[Resolve Cycle]]
+* [[Resolve Order]]
 * [[Array Access]]
 * [[String Interpolation]]
 * [[Late Applying]]
