@@ -71,3 +71,7 @@ And of course you do not have to name your member "reference_of_data" in order t
 Member names are only relevant for path declarations.
 
 Start by understanding [[Command Categories]].
+
+Yours,\
+Hawk aka Max\
+_Coldrock Games_
