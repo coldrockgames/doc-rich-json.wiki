@@ -12,7 +12,7 @@ For reference, see also the Raptor function `file_read_struct`[here](https://git
 **path:** Define the path to a JSON file like this 'my/path/to/file', the path must be absolute, starting from the 'datafiles' folder inside your project directory.
 
 ## Example
-### Before Applyment
+### Before Apply
 <img width="402" height="437" alt="image" src="https://github.com/user-attachments/assets/71893325-cd3e-48b2-979c-6e9fb86258d0" />
 
 ```JS
@@ -21,7 +21,7 @@ For reference, see also the Raptor function `file_read_struct`[here](https://git
     "ref_file": "#file:skins/default_skin"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "ref_file": _content of the JSON file_
@@ -35,4 +35,7 @@ This command allows you to build a highly modular file structure without changin
 For example, you can have one master file that references multiple other data files.
 And it gets even better when combined with the [#folder](https://github.com/coldrockgames/doc-rich-json/wiki/%23file/_edit#folder)
  command!
-# Author’s Recommendation: [[#folder]]
+
+---
+
+### Author’s Recommendation: next read [[#folder]]
