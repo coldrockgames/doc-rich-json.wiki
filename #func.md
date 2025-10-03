@@ -11,7 +11,7 @@ The `#func` command works similar to [[#asset]], but instead of referencing asse
 **name:** The case-sensitive name of the GML function to reference.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 // somewhere in gml code:
 function do_something() { ... }
@@ -21,10 +21,13 @@ function do_something() { ... }
     "ref_func": "#func:do_something"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "ref_func": _function pointer_
 }
 ```
-# Author’s Recommendation: Next up: [[#copy]]
+
+---
+
+### Author’s Recommendation: next read [[#copy]]
