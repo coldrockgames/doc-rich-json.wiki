@@ -14,4 +14,6 @@ The word 'key' again comes from the JSON format, the equivalent in GameMaker wou
 > In fact: `"#some_command:some_name": { ... }` is going to be resolved as \
 > `"some_name": { ... }`
 
-### Recommendation: check out [[#ref|#ref (reference)]]
+---
+
+### Author's recommendation: next read [[#ref|#ref (reference)]]
