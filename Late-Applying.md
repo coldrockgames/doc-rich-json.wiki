@@ -3,14 +3,15 @@ If **String Interpolation** wasn’t challenging enough, then **Late Applying** 
 Because of the varying timing of resolution, this feature can become quite complex. 
 
 ## When does RichJSON resolve?
-### Normal Applyment
+### Normal Apply
 When reading any JSON file with raptor (including **LG** and **RACE**),  
 RichJson temporarily disables certain commands so they can be handled later during **Late Applyment**.  
 
 **Disabled Commands:**    
 `#self`, `#twin`, `#invoke`, `#choose`, `#script`, `#find`, `#spawn`, `#states`, `#ui_root`, `#ui` \
 After reading any JSON file with raptor, these commands are going to be enabled again.
-### Late Applyment
+
+### Late Apply
 To process the **Late Applyment**, the data struct must be resolved again.  
 There are two options:
 
