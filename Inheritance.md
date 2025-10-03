@@ -42,7 +42,7 @@ Let me introduce you to you **RichJSON's Multi-Inheritance**!
 >
 > In particular:
 >* Child structs will **never** directly reference parent members
->* Instead, values are copied, ensuring independence from the parent
+>* Instead, values are copied, ensuring independency from the parent
 > 
 ```JS
 // some_file.json
