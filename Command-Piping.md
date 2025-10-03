@@ -45,4 +45,7 @@ For example:`#file:my/path|without/ref`
     "function_result": "Hello World!"                // "#ref:some_struct|#invoke:some_function"
 }
 ```
-# Author’s Recommendation: [[Array Access]]
+
+---
+
+### Author’s Recommendation: next read [[Array Access]]
