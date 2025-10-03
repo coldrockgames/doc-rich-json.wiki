@@ -5,20 +5,23 @@ The `#scribble` command simply resolves a [scribble color](https://www.jujuadams
 **member:** `{ "key": "#scribble:<name>" }` \
 **key:** _no implementation_
 ### Param(s)
-**name:** Case sensitiv name of the color consant you want to reference.
+**name:** Case sensitive name of the color constant you want to reference.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 { // <-- root
     // in the above line the `#scribble` command is going to reference the color named 'title'
     "ref_scribble": "#scribble:title"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "ref_scribble": _runtime color value_
 }
 ```
-# Auther Recomentation, check out: [[#color]]
+
+---
+
+### Author’s Recommendation: next read [[#color]]
