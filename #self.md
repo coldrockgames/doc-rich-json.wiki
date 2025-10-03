@@ -1,8 +1,8 @@
 ## Description
-The `#self`command uses the same behaviour like [[#twin]], \
-but instead of cloning the given struct, it can be used to reference members at [[Late Applyment]]. \
-For example, when the root struct becomes the object that is going to be created, its than possible to reference members of this object. \
-If this sounded confusing to you, please check out the [[#twin]] command first, where this behaviour get's explained indept.
+The `#self` command uses the same behavior like [[#twin]], \
+but instead of cloning the given struct, it can be used to reference members at [[Late Applying]]. \
+For example, when the root struct becomes the object that is going to be created, it's then possible to reference members of this object. \
+If this sounds confusing to you, please check out the [[#twin]] command first, where this behavior get's explained in depth.
 
 ## Syntax
 **mem:** `{ "key": "#self:<path>" }` \
@@ -11,7 +11,7 @@ If this sounded confusing to you, please check out the [[#twin]] command first, 
 **path:** Define the path to a member like this 'my/path/to/member'.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 var init_struct = { // init struct 
     ref_sprite_index: "#self:sprite_index",
@@ -21,9 +21,9 @@ var init_struct = { // init struct
 
 var obj = instance_create(20, 20, "MyLayer", Spider, init_struct);
 ```
-### After Late Applyment
+### After Late Apply
 > [!IMPORTANT]
-> Notice how `#self` acts as the current root, in this case, it is going to be the object, since its a late apply command. \
+> Notice how `#self` acts as the current root, in this case, it is going to be the object, since it's a late apply command. \
 > `#self` != self --> `#self` == root struct
 ```JS
 { // <-- obj struct
@@ -39,4 +39,7 @@ obj.ref_sprite_index == obj.sprite_index
 obj.ref_image_alpha == obj.image_alpha
 obj.ref_some_function == obj.some_function
 ```
-# Author’s Recommendation: Next up: [[#invoke]]
+
+---
+
+### Author’s Recommendation: next read [[#invoke]]
