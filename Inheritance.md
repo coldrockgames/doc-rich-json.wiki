@@ -1,8 +1,8 @@
 ## Description
 When used correctly, this is where the real magic happens.  
-Inheritance is one of the main reasons why **RichJSON** is so highly modular and efficient at reducing redundancy. \  
+Inheritance is one of the main reasons why **RichJSON** is so highly modular and efficient at reducing redundancy.
 
-Let me introduce you to you **RichJSON's Multi Inheritance**!
+Let me introduce you to you **RichJSON's Multi-Inheritance**!
 
 ## Syntax
 **mem:** _no implementation_ \
