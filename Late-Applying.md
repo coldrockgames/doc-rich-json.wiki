@@ -1,5 +1,5 @@
 ## Description
-If **String Interpolation** wasn’t challenging enough, then **Late Applyment** is for you.  
+If **String Interpolation** wasn’t challenging enough, then **Late Applying** is for you.  
 Because of the varying timing of resolution, this feature can become quite complex. 
 
 ## When does RichJSON resolve?
