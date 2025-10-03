@@ -10,7 +10,7 @@ The `#rgb` command simply resolves a rgb color at runtime.
 **(b)lue:** Blue proportion 0-255 | hex
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 { // <-- root
     // in the above line the `#rgb` command is going to create the rgb color red
@@ -18,11 +18,14 @@ The `#rgb` command simply resolves a rgb color at runtime.
     "color_red_hex": "#rgb:FF0000"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "color_red": _runtime color value_,
     "color_red_hex": _runtime color value_
 }
 ```
-# Auther Recomentation, check out: [[#bgr]]
+
+---
+
+### Author’s Recommendation: next read [[#bgr]]
