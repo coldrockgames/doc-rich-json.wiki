@@ -19,7 +19,7 @@ Called later during [[Late Applying]].
 **separator:** `,`
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 function ILoggable() constructor {
     
@@ -39,7 +39,7 @@ function ILoggable() constructor {
     "interface_struct;ILoggable": {}
 }
 ```
-### After Applyment
+### After Apply
 > [!NOTE]
 > The interface and the `ctor` function implemented everything as specified
 ```JS
@@ -55,4 +55,7 @@ function ILoggable() constructor {
     }
 }
 ```
-# Author's Recommendation: [[Advanced Key Syntax]]
+
+---
+
+### Author’s Recommendation: next read [[Advanced Key Syntax]]
