@@ -11,7 +11,7 @@ It is used to **merge structs or arrays**.
 'path/to/struct1, path/to/struct2, ... path/to/structx'.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 { // <-- root
     "first_struct": {
@@ -30,7 +30,7 @@ It is used to **merge structs or arrays**.
     "join_some_arrays2": "#join:second_struct/some_array, first_struct/some_array"
 }
 ```
-### After Applyment
+### After Apply
 > [!NOTE]
 > When joining structs, the left-hand struct loses against the right-hand struct.\
 > In other words: \
@@ -65,4 +65,7 @@ It is used to **merge structs or arrays**.
     "join_some_arrays2": [ 4, 0, 1, 2, 3 ]        // "#join:second_struct/some_array, first_struct/some_array"
 }
 ```
-# Author’s Recommendation: [[#merge_folder]]
+
+---
+
+### Author’s Recommendation: next read [[#merge_folder]]
