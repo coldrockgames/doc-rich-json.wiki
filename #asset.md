@@ -13,7 +13,7 @@ This includes assets such as game objects, sprites, animation curves, sounds, sc
 **name:** The case-sensitive name of the asset you want to reference.
 
 ## Example
-### Before Applyment
+### Before Apply
 <img width="399" height="177" alt="image" src="https://github.com/user-attachments/assets/4aa8085c-7ca1-4901-8234-20489c76df51" />
 
 ```JS
@@ -22,10 +22,13 @@ This includes assets such as game objects, sprites, animation curves, sounds, sc
     "ref_asset": "#asset:sprDefaultButton"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "ref_asset": _runtime asset id_
 }
 ```
-# Author’s Recommendation: [[#file]]
+
+---
+
+### Author’s Recommendation: next read [[#file]]
