@@ -31,14 +31,14 @@ When using the raptor `instance_create` function or the [raptor Skin](https://gi
 
 ### Why is it important to understand Late Apply?
 Because the tricky part is that commands can be influenced by late apply commands, which can be complex sometimes. \
-In addition, features like [[Constructor]] and [[Interface]] also have late apply behavior, which will be covered later. \
+In addition, features like [[Constructor]] and [[Interface]] also have late apply behavior, which will be covered later. 
 
 > [!IMPORTANT]
 > The following examples are not [[Best Practices]].  
 > They are only intended to demonstrate possible use cases.
 
 ## Example 1 Random Monsters
-### Before Applyment
+### Before Apply
 ```JS
 // Image you want some random looking monsters
 // spider.json
@@ -46,7 +46,7 @@ In addition, features like [[Constructor]] and [[Interface]] also have late appl
     "sprite_index": "#asset:sprSpiderIdle_type{#choose:1,2,3,4,5}"
 }
 ```
-### After Normal Applyment
+### After Normal Apply
 > [!NOTE]
 > The [[#asset]] command is not resolved because of the late apply command [[#choose]]
 ```JS
@@ -57,7 +57,7 @@ var init_data = file_read_struct("monsters/spider.json");
     "sprite_index": "#asset:sprSpiderIdle_type{#choose:1,2,3,4,5}"
 }
 ```
-### After Late Applyment
+### After Late Apply
 ```JS
 // somewhere in gml code:
 // Since instance_create automatically resolves RichJson, the spiders will get random sprites:
@@ -70,7 +70,7 @@ var spider3 = instance_create(20, 60, Spider, init_data);
 }
 ```
 ## Example 2 Preprocessing
-### Before Applyment
+### Before Apply
 ```JS
 // Image you want to make some preprocessing
 // spider.json
@@ -79,7 +79,7 @@ var spider3 = instance_create(20, 60, Spider, init_data);
     "hp": "#self#invoke:calculate_health_points"
 }
 ```
-### After Normal Applyment
+### After Normal Apply
 > [!NOTE]
 > [[#self]] and [[#invoke]] are late apply commands
 ```JS
@@ -90,7 +90,7 @@ var init_data = file_read_struct("monsters/spider.json");
     "hp": "#self#invoke:calculate_health_points"
 }
 ```
-### After Late Applyment
+### After Late Apply
 ```JS
 // somewhere in gml code:
 var spider = instance_create(20, 20, Spider, init_data);
@@ -100,7 +100,7 @@ var spider = instance_create(20, 20, Spider, init_data);
 }
 ```
 ## Example 3 Modular Content Creation
-### Before Applyment
+### Before Apply
 ```JS
 // Image you have a base file and a specific monster file
 // base.json
@@ -115,7 +115,7 @@ var spider = instance_create(20, 20, Spider, init_data);
     "stats_text": "Name: {#ref:name} \n HP: {#self:hp}"
 }
 ```
-### After Normal Applyment
+### After Normal Apply
 ```JS
 // somewhere in gml code:
 var init_data = struct_join(
@@ -129,7 +129,7 @@ var init_data = struct_join(
     "stats_text": "Name: Spider \n HP: {#self:hp}"
 }
 ```
-### After Late Applyment
+### After Late Apply
 ```JS
 // somewhere in gml code:
 var spider = instance_create(20, 20, Spider, init_data);
