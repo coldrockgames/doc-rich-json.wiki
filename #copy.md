@@ -10,7 +10,7 @@ It is used to **recursively clone structs or arrays**.
 The specified member (including all its children) will be cloned.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 { // <-- root
     "some_struct": {
@@ -21,7 +21,7 @@ The specified member (including all its children) will be cloned.
     "copy_struct": "#copy:some_struct"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "some_struct": {
@@ -35,4 +35,7 @@ The specified member (including all its children) will be cloned.
     },
 }
 ```
-# Author's Recommendation: [[Command Batching]]
+
+---
+
+### Author’s Recommendation: next read [[Command Batching]]
