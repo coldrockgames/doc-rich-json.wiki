@@ -47,7 +47,7 @@ But exactly this behavior was our problem, since you **mostly not want** your ru
 
 ## Syntax
 **member:** _no implementation_ \
-**key:** `{ "#twin:key": { ... }`
+**key:** `{ "#twin:key": { ... } }`
 ### Param(s)
 There are no parameters, just a struct that is going to be cloned. ([deep_copy](https://github.com/coldrockgames/gml-raptor/wiki/Little-Helpers))
 
