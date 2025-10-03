@@ -1,5 +1,5 @@
 ## Description
-Now things get interesting   
+Now things get interesting:\
 With **string interpolation**, it is possible to create **complex RichJson expressions**.  
 This feature becomes especially powerful because **interpolations can be nested** in RichJson!
 
@@ -49,4 +49,7 @@ Use `{{` and `}}` instead.
     "escaped": "Hello {World!}"                     // "Hello {{}World!{}}"
 }
 ```
-# Author’s Recommendation: [[Late Applyment]]
+
+---
+
+### Author’s Recommendation: next read [[Late Applying]]
