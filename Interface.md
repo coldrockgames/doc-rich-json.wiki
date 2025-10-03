@@ -8,7 +8,7 @@ Just like with [[Constructors|Constructor]], RichJSON provides **two types of In
 Called instantly when RichJSON is resolved. (e.g. via `file_read_struct` or `rich_json_apply`)
 
 **2. Late Apply Interface** \
-Called later during [[Late Applyment]].
+Called later during [[Late Applying]].
 
 
 ## Syntax
