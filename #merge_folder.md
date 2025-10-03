@@ -9,7 +9,7 @@ but instead of referencing individual structs or arrays, it merges **all files c
 **path:** Define which folder is going to be merged like 'path/to/folder'.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 // For the sake of simplicity:
 // Let's assume that the folder named 'normal_spider' located in 'monsters'
@@ -41,7 +41,7 @@ but instead of referencing individual structs or arrays, it merges **all files c
     "normal_spider": "#merge_folder:monsters/normal_spider",
 }
 ```
-### After Applyment
+### After Apply
 > [!NOTE]
 > This is only a simplified example, not a best-practice guide. \
 > There are usually better ways to structure and manage your data, depending on your use case.
@@ -64,4 +64,7 @@ but instead of referencing individual structs or arrays, it merges **all files c
     }
 }
 ```
-# Author’s Recommendation: Next up: [[#func]]
+
+---
+
+### Author’s Recommendation: next read [[#func]]
