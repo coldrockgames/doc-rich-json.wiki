@@ -8,7 +8,7 @@ The `#global` command acts very similar to the [[#ref|#ref (reference)]] command
 **path:** Define the path to a global variable like 'name_of_global_var', its also possible to reference members in the global variable (struct) like 'my_global/some_member'.
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 // somewhere in gml code:
 global.some_global = {
@@ -25,7 +25,7 @@ global.some_global = {
     "ref_struct": "#global:some_global/some_struct"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "ref_global": {                                          // "#global:some_global"
@@ -40,4 +40,7 @@ global.some_global = {
     }
 }
 ```
-# Author’s Recommendation: check out: [[#asset]]
+
+---
+
+### Author’s Recommendation: next read [[#asset]]
