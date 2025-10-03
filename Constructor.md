@@ -1,5 +1,5 @@
 ## Description
-By now you can modulary define your game data in JSON files, but something is still missing, right? \
+By now you can define your game data in JSON files modular, but something is still missing, right? \
 As a game developer, you absolutely want to have **data classes** in your game logic.  
 Wouldn't it be great if you could use them **directly in JSON**? \
 
