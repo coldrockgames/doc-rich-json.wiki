@@ -10,17 +10,20 @@ The `#hsv` command simply resolves a hsv color at runtime.
 **value:** How dark the colour is 0-255
 
 ## Example
-### Before Applyment
+### Before Apply
 ```JS
 { // <-- root
     // in the above line the `#hsv` command is going to create the hsv color red
     "color_red": "#hsv:0, 255, 255",
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "color_red": _runtime color value_,
 }
 ```
-# Auther Recomentation, check out: [[#scribble]]
+
+---
+
+### Author’s Recommendation: next read [[#scribble]]
