@@ -27,7 +27,7 @@ But be careful: these features can only be combined in the correct order.
 Let me give you some examples:
 
 ## Examples
-### Before Applyment
+### Before Apply
 > [!IMPORTANT]
 > If you want to know what `#twin` does, check out this [[page|#twin]].
 
@@ -70,7 +70,7 @@ function ILoggable() constructor {
      }
 }
 ```
-### After Applyment
+### After Apply
 > [!NOTE]
 > No late applyment features were used here, except for the [[#twin]] command.
 ```JS
