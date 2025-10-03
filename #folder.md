@@ -10,7 +10,7 @@ For further reference, see also the Raptor function `directory_read_data_tree` [
 The path must be absolute, starting from the datafiles folder inside your project directory.
 
 ## Example
-### Before Applyment
+### Before Apply
 <img width="402" height="437" alt="image" src="https://github.com/user-attachments/assets/71893325-cd3e-48b2-979c-6e9fb86258d0" />
 
 ```JS
@@ -19,7 +19,7 @@ The path must be absolute, starting from the datafiles folder inside your projec
     "ref_folder": "#folder:skins"
 }
 ```
-### After Applyment
+### After Apply
 ```JS
 {
     "ref_folder": {
