@@ -1,5 +1,5 @@
 ## Description
-The reference command is one of the core commands which is the reason why RichJson became so highly modular in the first place and also the origin of every other command that followed after. It is very important to get this command right, but no pressure, it is very straight forward.
+The reference command is one of the core commands which is the reason why RichJSON became so highly modular in the first place and also the origin of every other command that followed after. It is very important to get this command right, but no pressure, it is very straight forward.
 
 ## Syntax
 **mem:** `{ "key": "#ref:<path>" }` \
