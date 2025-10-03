@@ -31,4 +31,4 @@ var obj = instance_create(20, 20, "MyLayer", Spider, init_struct);
 
 ---
 
-### Author’s Recommendation: next read [[#invoke]]
+### Author’s Recommendation: next read [[#choose]]
