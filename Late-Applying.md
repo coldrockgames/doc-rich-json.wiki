@@ -5,7 +5,7 @@ Because of the varying timing of resolution, this feature can become quite compl
 ## When does RichJSON resolve?
 ### Normal Apply
 When reading any JSON file with raptor (including **LG** and **RACE**),  
-RichJson temporarily disables certain commands so they can be handled later during **Late Applyment**.  
+RichJson temporarily disables certain commands so they can be handled later during the **Late Apply** phase.
 
 **Disabled Commands:**    
 `#self`, `#twin`, `#invoke`, `#choose`, `#script`, `#find`, `#spawn`, `#states`, `#ui_root`, `#ui` \
