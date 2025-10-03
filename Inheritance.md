@@ -11,7 +11,7 @@ Let me introduce you to you **RichJSON's Multi-Inheritance**!
 **command separator:** `,`
 
 ## Example
-### Before Applyment
+### Before Apply
 > [!NOTE]
 > [[#ref|#ref (reference)]] can be omitted
 ```JS
@@ -35,7 +35,7 @@ Let me introduce you to you **RichJSON's Multi-Inheritance**!
     }
 }
 ```
-### After Applyment
+### After Apply
 > [!IMPORTANT]
 > Inheritance may appear similar to the [[#join]] command, \
 > but keep in mind that RichJSON Inheritance behaves very differently when it comes to reference data types 
