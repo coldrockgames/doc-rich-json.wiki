@@ -72,4 +72,7 @@ Let me introduce you to you **RichJSON's Multi-Inheritance**!
     }
 }
 ```
-# Author Recommendation: [[Interface]]
+
+---
+
+### Author’s Recommendation: next read [[Interface]]
