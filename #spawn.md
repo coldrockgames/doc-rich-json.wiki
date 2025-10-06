@@ -1,5 +1,5 @@
 ## Description
-The `#spawn` command instantiates the specified objects by using the raptor `instance_create` function at [[Late Apply]].
+The `#spawn` command instantiates the specified objects by using the raptor `instance_create` function at [[Late Applying]].
 
 ## Syntax
 **mem:** _no implementation_ \
