@@ -16,6 +16,7 @@
   * [[Inheritance]]
   * [[Interface]]
   * [[Advanced Key Syntax]]
+  * [[Keep Key Command]]
 ## Reference Commands
 * [[#ref (reference)]]
 * [[#global]]
