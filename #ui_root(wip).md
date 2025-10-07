@@ -31,32 +31,67 @@ The `#ui_root` command uses the raptor [UI System](https://github.com/coldrockga
 ## Example
 ### Before Apply
 ```JS
-var init = {
-     "#states:state_def": {
-          "init_state": "idle",
-          "states": [
-               { "name": "idle", "on_enter": "#script:spider/idle_enter" },
-               { "name": "move", "on_step": "#script:spider/move_step" }
+// somewere in the skin definition:
+{
+    "MainRoomController": {
+         "#ui_root:header": {
+              "style": [
+                    [ "#asset:Panel", { "skin_flavor": "header_bar", },
+                          [ "#asset:Label", { "dock": "#enum:dock.left", "margin_left": 16, "scribble_text_align": "[fa_middle][fa_left]" } ],
+                                [ "#asset:ImageButton", {
+                                        "sprite_to_use": "#asset:sprSettingsIcon",
+                                        "tooltip_text": "=tooltips/settings",
+                                        "on_left_click": "#script:ui/open_settings",
+                                        "max_width": 64,
+                                        "max_height": 64,
+                                        "align": [ 1, 2, -16 ] }
+                                 ]
+                          ]
+                     ]
+               ]
           }
-     }
+     },
+     "Panel.header_bar": {
+           "dock": "#enum:dock.top", 
+           "is_touchable": true,
+           "margin_bottom": 4,
+           "max_height": 64,
+           "sprite_index": "#asset:sprHeaderBar"
+    }
 }
 ```
 ### After Late Apply
 ```JS
-var obj = instance_create(20, 20, "MyLayer", Spider, init);
-
-// init struct
+// somewere in the skin definition:
 {
-     "state_def": {
-          "init_state": "idle",
-          "states": [
-               { "name": "idle", "on_enter": _script function_ },
-               { "name": "move", "on_step": _script funciton_ }
+    "MainRoomController": {
+         "header": {
+              "style": [
+                    [ _asset Panel id_, { "skin_flavor": "header_bar", },
+                          [ _asset Label id_, { "dock": "#enum:dock.left", "margin_left": 16, "scribble_text_align": "[fa_middle][fa_left]" } ],
+                                [ "#asset:ImageButton", {
+                                        "sprite_to_use": "#asset:sprSettingsIcon",
+                                        "tooltip_text": "=tooltips/settings",
+                                        "on_left_click": "#script:ui/open_settings",
+                                        "max_width": 64,
+                                        "max_height": 64,
+                                        "align": [ 1, 2, -16 ] }
+                                 ]
+                          ]
+                     ]
+               ]
           }
-     }
+     },
+     "Panel.header_bar": {
+           "dock": "#enum:dock.top", 
+           "is_touchable": true,
+           "margin_bottom": 4,
+           "max_height": 64,
+           "sprite_index": "#asset:sprHeaderBar"
+    }
 }
 ```
 
 ---
 
-### Author’s Recommendation: next read [[#ui_root]]
+### Author’s Recommendation: next read [[#ui]]
