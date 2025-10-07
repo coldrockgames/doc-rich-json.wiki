@@ -1,5 +1,5 @@
 ## Description
-The `#ui_root` command uses the raptor [UI System](https://github.com/coldrockgames/gml-raptor/wiki/UI-Subsystem) in order to add the specified controls. \
+The `#ui_root` command uses the raptor [UI System](https://github.com/coldrockgames/gml-raptor/wiki/UI-Subsystem) in order to add the specified controls on the `UI_ROOT`. \
 For this example I am going to use the [SKIN System](https://github.com/coldrockgames/gml-raptor/wiki/UI-Skins) since it will be easier, so make sure to understand this system first.
 
 ## Syntax
