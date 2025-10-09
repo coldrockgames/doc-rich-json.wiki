@@ -1,4 +1,4 @@
-You can find the configuration file in the `__GAME_SETUP__` folder.
+You can find the configuration file in the `__GAME_SETUP__` folder:
 ```JS
 // Determines if RichJson will be applied for game files that are read
 // by the raptor file functions.
