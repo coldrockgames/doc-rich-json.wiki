@@ -97,4 +97,4 @@ function rich_json_module_exists(_name) {
 
 ---
 
-### Author’s Recommendation: next read [[Array Access]]
+### Author’s Recommendation: next read [[Configuration]]
