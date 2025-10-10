@@ -21,4 +21,4 @@ function(_cryptkey, _add_to_cache, _root, _current, _command, _member, _address,
 
 ---
 
-### Author’s Recommendation: next read [[#self]]
+### Author’s Recommendation: next read [[]]
