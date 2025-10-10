@@ -106,4 +106,4 @@ function ILoggable() constructor {
 
 ---
 
-### Author’s Recommendation: next read: dive into the late apply commands, starting with: [[Late Applying]]
+### Author’s Recommendation: next read: [[Late Applying]]
