@@ -7,10 +7,10 @@
 * [[Command Categories]]
 * [[Command Batching]]
 * [[Command Piping]]
-* [[Resolve Order]]
 * [[Array Access]]
 * [[String Interpolation]]
 * [[Late Applying]]
+* [[Resolve Order]]
 * Json Key Only
   * [[Constructor]]
   * [[Inheritance]]
