@@ -15,3 +15,7 @@ You can find the configuration file in the `__GAME_SETUP__` folder:
 #macro RICH_JSON_AUTO_INCLUDED_MODULES			global.__rich_json_auto_included_modules
 RICH_JSON_AUTO_INCLUDED_MODULES = [ "raptor", "raptor_ui" ]
 ```
+
+---
+
+### Author’s Recommendation: next read [[Resolve Order]]
