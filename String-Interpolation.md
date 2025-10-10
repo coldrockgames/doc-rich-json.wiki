@@ -52,4 +52,4 @@ Use `{{` and `}}` instead.
 
 ---
 
-### Author’s Recommendation: next read [[Late Applying]]
+### Author’s Recommendation: next read [[Constructor]]
