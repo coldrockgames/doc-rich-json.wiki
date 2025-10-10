@@ -143,4 +143,4 @@ var spider = instance_create(20, 20, Spider, init_data);
 
 ---
 
-### Author’s Recommendation: next read [[Constructor]]
+### Author’s Recommendation: next read [[#twin]]
