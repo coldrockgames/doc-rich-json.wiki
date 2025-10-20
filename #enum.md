@@ -10,7 +10,7 @@ function rich_json_add_enums(_enums) {
 ///@desc Adds an enum value to the global enum struct.
 function rich_json_add_enum(_name, _value) {
 ```
-### Key Command
+### 2. Key Command
 ```JS
 {
     "#enum:def_enum": {
