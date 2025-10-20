@@ -1,6 +1,6 @@
 ## Description
-The `#enum` command resolves a **GameMaker Enum** at runtime. These enums are definied in a static enum struct that can be extended by using the following two possibilities:
-### Add Methodes
+The `#enum` command resolves a **GameMaker Enum** at runtime. These enums are definied in a static enum struct that can be extended by using the following two approaches:
+### 1. Add Methodes
 ```JS
 ///@func rich_json_add_enums(_enums)
 ///@desc Adds enum values to the global enum struct.
