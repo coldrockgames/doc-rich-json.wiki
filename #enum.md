@@ -1,0 +1,68 @@
+## Description
+The `#enum` command resolves a **GameMaker Enum** at runtime. These enums are definied in a static enum struct that can be extended by using the following two possibilities:
+### Add Methodes
+```JS
+///@func rich_json_add_enums(_enums)
+///@desc Adds enum values to the global enum struct.
+function rich_json_add_enums(_enums) {
+
+///@func rich_json_add_enum(_name, _value)
+///@desc Adds an enum value to the global enum struct.
+function rich_json_add_enum(_name, _value) {
+```
+### Key Command
+```JS
+{
+    "#enum:def_enum": {
+         "state.idle": 0,
+         "state.move": 1,
+         "state.die": 2
+    }
+}
+```
+ 
+## Syntax
+**member:** `{ "key": "#enum:<name>.<key>" }` \
+**key:**
+```JS
+{ 
+   "#enum:key": {
+      <enum_definition1>,
+      <enum_definition2>,
+      <enum_definition3>,
+      ...
+   }
+}
+```
+### Param(s)
+**name:** The case-sensitive name of the enum you want to use. \
+**key:** The case-sensitive key of the enum you want to use. \
+**enum_definition:** Define a enum const like `"<enum_name>.<const_name>": <const_value>`.
+
+## Example
+### Before Apply
+```JS
+{ // <-- root
+    "#enum:def_enum": {
+         "state.idle": 0,
+         "state.move": 1,
+         "state.die": 2
+    },
+    "ref_enum": "#enum:state.idle"
+}
+```
+### After Apply
+```JS
+{
+    "def_enum": {
+         "state.idle": 0,
+         "state.move": 1,
+         "state.die": 2
+    },
+    "ref_enum": 0
+}
+```
+
+---
+
+### Author’s Recommendation: next read [[#macro]]
