@@ -25,4 +25,4 @@ For example: vk_left, mb_left, fa_left, ...
 
 ---
 
-### Author’s Recommendation: next read [[#file]]
+### Author’s Recommendation: next read [[#enum]]
