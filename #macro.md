@@ -1,5 +1,5 @@
 ## Description
-The `#macro` command works very similiar to the #macro feature but instead of a text replacement, the value is going to be referenced. And is also extendable by using the following two methods:
+The `#macro` command works very similiar to the #macro feature but instead of a text replacement, the value is going to be referenced. And is also extendable by using the following two approuches:
 ### 1. Add Methodes
 ```JS
 ///@func rich_json_add_macros(_macros)
