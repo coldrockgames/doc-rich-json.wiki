@@ -43,7 +43,7 @@ function rich_json_add_macro(_name, _value) {
     "#macro:def_macro": {
          "MY_MACRO": "HelloWorld!"
     }
-    "ref_macro": "#enum:MY_MACRO"
+    "ref_macro": "#macro:MY_MACRO"
 }
 ```
 ### After Apply
