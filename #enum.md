@@ -14,9 +14,11 @@ function rich_json_add_enum(_name, _value) {
 ```JS
 {
     "#enum:def_enum": {
-         "state.idle": 0,
-         "state.move": 1,
-         "state.die": 2
+         "state": {
+               "idle": 0,
+               "move": 1,
+               "die": 2
+         }
     }
 }
 ```
