@@ -46,9 +46,11 @@ function rich_json_add_enum(_name, _value) {
 ```JS
 { // <-- root
     "#enum:def_enum": {
-         "state.idle": 0,
-         "state.move": 1,
-         "state.die": 2
+         "state": {
+               "idle": 0,
+               "move": 1,
+               "die": 2
+         }
     },
     "ref_enum": "#enum:state.idle"
 }
@@ -57,9 +59,11 @@ function rich_json_add_enum(_name, _value) {
 ```JS
 {
     "def_enum": {
-         "state.idle": 0,
-         "state.move": 1,
-         "state.die": 2
+         "state": {
+               "idle": 0,
+               "move": 1,
+               "die": 2
+         }
     },
     "ref_enum": 0
 }
