@@ -24,7 +24,7 @@ function rich_json_add_enum(_name, _value) {
 ```
  
 ## Syntax
-**member:** `{ "key": "#enum:<name>.<key>" }` \
+**member:** `{ "key": "#enum:<name>.<const>" }` \
 **key:**
 ```JS
 { 
@@ -38,8 +38,8 @@ function rich_json_add_enum(_name, _value) {
 ```
 ### Param(s)
 **name:** The case-sensitive name of the enum you want to use. \
-**key:** The case-sensitive key of the enum you want to use. \
-**enum_definition:** Define a enum const like `"<enum_name>.<const_name>": <const_value>`.
+**const:** The case-sensitive const of the enum you want to use. \
+**enum_definition:** Define a enum like `"<name>": { <consts> }`.
 
 ## Example
 ### Before Apply
