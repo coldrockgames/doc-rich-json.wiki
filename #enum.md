@@ -44,6 +44,13 @@ function rich_json_add_enum(_name, _value) {
 ## Example
 ### Before Apply
 ```JS
+// somewhere in gml:
+rich_json_add_enum("state", { idle: 0, move: 1, die: 2 });
+// or if you want to define more than one enum:
+rich_json_add_enums({ 
+     state: { idle: 0, move: 1, die: 2 }
+});
+
 { // <-- root
     "#enum:def_enum": {
          "state": {
