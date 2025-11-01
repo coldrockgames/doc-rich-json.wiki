@@ -43,6 +43,7 @@
 ## Modules
 * [[Create a Module]]
 * raptor
+  * [[#theme]]
   * [[#scribble]]
   * [[#script]]
   * [[#find]]
