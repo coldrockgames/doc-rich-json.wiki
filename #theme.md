@@ -24,4 +24,4 @@ The `#theme` command simply resolves a raptor [Theme Color](https://github.com/c
 
 ---
 
-### Author’s Recommendation: next read [[#color]]
+### Author’s Recommendation: next read [[#scribble]]
