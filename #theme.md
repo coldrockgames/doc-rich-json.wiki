@@ -12,7 +12,7 @@ The `#theme` command simply resolves a raptor [Theme Color](https://github.com/c
 ```JS
 { // <-- root
     // in the above line the `#theme` command is going to reference the color named 'main'
-    "ref_theme": "#scribble:main"
+    "ref_theme": "#theme:main"
 }
 ```
 ### After Apply
